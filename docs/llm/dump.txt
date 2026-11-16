@@ -1,8 +1,8 @@
 ===============================================================================
 PROJECT EXPORT
-Generated (UTC): 2026-11-16 23:48:30
+Generated (UTC): 2026-11-16 23:49:24
 Project Path:    /home/kushal/src/dotnet/HelloXUnit
-Git Commit:      1b8228b07fb4069c4067bad2af7a6546ffdde83c
+Git Commit:      5d51b904a44cd537c6dd0ee438f5a3ea9739758a
 Git Branch:      master
 Git Dirty:       no
 .NET SDK:        10.0.113
@@ -4787,8 +4787,8 @@ MODIFIED: 2026-10-07 23:12:42 (UTC)
 FILE:     Directory.Packages.props
 SIZE:     0.48 KB (487 bytes)
 LINES:    12
-SHA256:   f0bee03ab4fcb1271ce64bbf6a40b80efa40f29399ee9fd4781c59e6f82e0b49
-MODIFIED: 2026-11-09 13:48:42 (UTC)
+SHA256:   2ab1bc04dd19083a03d87d9070dcf0f6818d69cdec76909b4850e2f92bf21373
+MODIFIED: 2026-11-16 23:49:00 (UTC)
 ================================================================================
 
 <Project>
@@ -4800,7 +4800,7 @@ MODIFIED: 2026-11-09 13:48:42 (UTC)
     <ItemGroup>
         <PackageVersion Include="xunit.v3" Version="4.0.3" />
         <PackageVersion Include="xunit.runner.visualstudio" Version="4.0.1" />
-        <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.11.0" />
+        <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.12.0" />
     </ItemGroup>
 </Project>
 
@@ -5199,9 +5199,9 @@ dotnet stryker "$@"
 
 
 ===============================================================================
-EXPORT COMPLETED (UTC): 2026-11-16 23:48:30
+EXPORT COMPLETED (UTC): 2026-11-16 23:49:25
 Total Files Exported:   19
 Total Source Size:      0.17 MB (176823 bytes)
 Output File:            /home/kushal/src/dotnet/HelloXUnit/docs/llm/dump.txt
 ===============================================================================
-DUMP SHA256 (of all lines above this one): 97b8e4da64a4c1876d5c8fd199aa2626090af44f84ef60582b3497f34380d10e
+DUMP SHA256 (of all lines above this one): 362d3b42fa2d2eec15c61a7cff51f17cc33b3c2ba4246abd3ebe4aa9c4ca165a
