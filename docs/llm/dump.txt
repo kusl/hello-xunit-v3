@@ -1,11 +1,11 @@
 ===============================================================================
 PROJECT EXPORT
-Generated (UTC): 2026-11-16 23:49:24
+Generated (UTC): 2026-11-16 23:52:08
 Project Path:    /home/kushal/src/dotnet/HelloXUnit
-Git Commit:      5d51b904a44cd537c6dd0ee438f5a3ea9739758a
+Git Commit:      af8d2c80a089869a7c682df90b3c866fc0c380ef
 Git Branch:      master
 Git Dirty:       no
-.NET SDK:        10.0.113
+.NET SDK:        11.0.100-rc.3.26522.148
 Files Exported:  19
 ===============================================================================
 
@@ -4763,23 +4763,24 @@ MODIFIED: 2026-10-07 23:49:57 (UTC)
 
 ================================================================================
 FILE:     Directory.Build.props
-SIZE:     0.41 KB (418 bytes)
-LINES:    12
-SHA256:   35e5c2bc5924891a29f0ef98f95a4fa3a7c6c07fcebb6e22db0ad5c4ffa2ca93
-MODIFIED: 2026-10-07 23:12:42 (UTC)
+SIZE:     0.51 KB (519 bytes)
+LINES:    13
+SHA256:   e17694c185c604769d59d5999e7f12a799567cedc3eef21bd08b468c62367cba
+MODIFIED: 2026-11-16 23:51:13 (UTC)
 ================================================================================
 
 <Project>
-
-    <PropertyGroup>
-        <TargetFramework>net10.0</TargetFramework>
-        <ImplicitUsings>enable</ImplicitUsings>
-        <Nullable>enable</Nullable>
-        <LangVersion>latest</LangVersion>
-        <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
-        <EnableNETAnalyzers>true</EnableNETAnalyzers>
-        <EnforceCodeStyleInBuild>true</EnforceCodeStyleInBuild>
-    </PropertyGroup>
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <AnalysisLevel>latest-recommended</AnalysisLevel>
+    <EnforceCodeStyleInBuild>true</EnforceCodeStyleInBuild>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <IsPackable>false</IsPackable>
+    <!-- <NoWarn>$(NoWarn);CA1303;CA2007;CA1848;CA1873;CA1716</NoWarn> -->
+  </PropertyGroup>
 </Project>
 
 
@@ -5162,16 +5163,17 @@ log "$CYAN" "Total source size: ${TOTAL_MB} MB across ${FILE_COUNT} files"
 
 ================================================================================
 FILE:     global.json
-SIZE:     0.14 KB (141 bytes)
-LINES:    9
-SHA256:   925ac158eb7dd10cf82702ed4fbf092b83aeb79c17b66fa577ea7a5316d7b2c6
-MODIFIED: 2026-10-07 23:12:42 (UTC)
+SIZE:     0.18 KB (185 bytes)
+LINES:    10
+SHA256:   8330db5f5eb20a937e9195537364cca575d2eb0b6ec09753399f2c2e0b4abda2
+MODIFIED: 2026-11-16 23:50:12 (UTC)
 ================================================================================
 
 {
   "sdk": {
-    "version": "10.0.104",
-    "rollForward": "latestFeature"
+    "version": "11.0.100-rc.3.26522.148",
+    "rollForward": "latestFeature",
+    "allowPrerelease": true
   },
   "test": {
     "runner": "Microsoft.Testing.Platform"
@@ -5199,9 +5201,9 @@ dotnet stryker "$@"
 
 
 ===============================================================================
-EXPORT COMPLETED (UTC): 2026-11-16 23:49:25
+EXPORT COMPLETED (UTC): 2026-11-16 23:52:08
 Total Files Exported:   19
-Total Source Size:      0.17 MB (176823 bytes)
+Total Source Size:      0.17 MB (176968 bytes)
 Output File:            /home/kushal/src/dotnet/HelloXUnit/docs/llm/dump.txt
 ===============================================================================
-DUMP SHA256 (of all lines above this one): 362d3b42fa2d2eec15c61a7cff51f17cc33b3c2ba4246abd3ebe4aa9c4ca165a
+DUMP SHA256 (of all lines above this one): 30e269693e77f45aa6270be00be6e056f06fd748d0b1f8c20bdbbaaae016aa3e
