@@ -1,0 +1,62 @@
+================================================================================
+ai-data-center-pollution-carbon-emissions.html
+Source: RenderedHtml  Paragraphs: 23  Words: 1021
+================================================================================
+
+SUMMARY
+
+The largest data centers in the United States are responsible for an estimated 25.7 million metric tons of carbon dioxide emissions annually — almost as much as entire countries like Bolivia or Denmark — according to new research. Its authors, a team led by researchers from Harvard University, examined the electricity consumption and carbon emissions of 403 data centers from May 2024 to April 2025. They’re like, ‘How many data centers are there?
+
+ARTICLE
+
+Carbon Emissions of Biggest U.S. Data Centers Already Rival Entire Countries, Study Reveals
+Harvard researchers calculated emissions for 403 American data centers. It wasn’t easy.
+By The New York Times
+Published 2026-11-16 16:00 UTC
+https://www.nytimes.com/interactive/2026/11/16/climate/ai-data-center-pollution-carbon-emissions.html
+
+The largest data centers in the United States are responsible for an estimated 25.7 million metric tons of carbon dioxide emissions annually — almost as much as entire countries like Bolivia or Denmark — according to new research.
+
+The study, published Monday in the journal Nature Sustainability, delivers the first peer-reviewed estimates of carbon dioxide emissions from the country’s biggest data centers since the start of the artificial intelligence boom. Its authors, a team led by researchers from Harvard University, examined the electricity consumption and carbon emissions of 403 data centers from May 2024 to April 2025.
+
+All told, those data centers used almost 2 percent of U.S. electricity, more than New York City and Los Angeles combined, and represented about 0.5 percent of U.S. carbon dioxide emissions. Carbon dioxide is the primary greenhouse gas driving global warming.
+
+Data centers in just three states, Virginia, Iowa and Ohio, accounted for about half of the emissions estimated in the study. In states like Oregon, data centers are responsible for emitting less carbon dioxide per unit of electricity consumed because a larger share of their power is generated without fossil fuels, the study found.
+
+Across all 403 facilities, 54 percent of the electricity came from burning fossil fuels, mostly natural gas and coal.
+
+Much of the analysis in the study amounted to detective work, underscoring the secrecy under which A.I. companies have been allowed to operate. Without a public list of data centers to work with, the researchers began by consulting a commercial dataset whose licensing rules prevented them — and The New York Times — from publishing facilities’ addresses, names and owners.
+
+The researchers spent hours studying building footprints and satellite imagery to confirm the location and size of data centers, estimated how much electricity they could use and then calculated their emissions based on the mix of power plants supplying each regional electricity grid.
+
+“The fact that we had to go through such an extensive reconstruction process just to understand where the infrastructure is and how large it is tells you something about the lack of transparency itself in the industry,” said Gianluca Guidi, the Harvard scientist who led the research team.
+
+Michael Thomas, who runs the energy data company Cleanview and was not involved with the study, drew a contrast between data centers and power plants, which are required to publicly report all sorts of details about the environmental effects of their operations. Collecting the details of data center operations, on the other hand, requires sifting through millions of documents scattered across county, state and federal databases.
+
+“We’ve had, like, a half dozen senators reach out to us. They’re like, ‘How many data centers are there? We’re trying to write a bill,’” Mr. Thomas said. “Why is the Senate reaching out to me and not E.I.A. or FERC?” he added, using abbreviations for the U.S. Energy Information Administration and the Federal Energy Regulatory Commission.
+
+While states like Virginia and Ohio have begun moving toward stricter oversight, Dr. Guidi said the federal government should require the operators of large data centers to publicly disclose their electricity use and emissions.
+
+“Communities shouldn’t need a team of Harvard researchers to analyze satellite images to understand their environmental impact,” he said.
+
+Data center developers have multiple tools at their disposal to obfuscate the carbon and energy effects of their projects. Those layers of secrecy have emerged as a major point of concern in the growing resistance to data center projects nationwide. Voters opted to limit or prevent data center development in 40 of 41 relevant local ballot initiatives in this month’s midterm elections.
+
+“Non-disclosure agreements, hidden end users, and closed-door negotiations frame opposition narratives more consistently than any other concern,” according to a recent report by Relae, a climate and energy consultancy.
+
+Between March 2024 and early November 2026, local opposition has blocked or delayed at least 70 A.I. data center projects across 25 states, representing an estimated $271 billion in investment, according to Relae’s research.
+
+Fourteen of those projects were in Virginia, the heart of the data center boom. Virginia’s data centers accounted for more than a quarter of the emissions estimated in the study. In PJM Interconnection, the regional grid operator serving Virginia, about 60 percent of the electricity powering data centers is produced by fossil fuels.
+
+The figures in the study likely underestimate all U.S. data center emissions because the list of facilities it examined does not represent a complete inventory. It excludes hundreds of possible data centers the researchers could not sufficiently verify, as well as facilities that bypass the grid by drawing power from on-site generators.
+
+It is also a snapshot of an industry growing at breakneck speed. The average facility in the study had an electrical capacity of about 40 megawatts, whereas upcoming projects, such as Meta’s 5-gigawatt Hyperion campus in Louisiana, will have more than 100 times that capacity.
+
+Still, outside researchers said the study provides a crucial baseline for understanding the climate change implications of the A.I. buildout.
+
+“It resets our understanding of these large data centers that are already operating, that they use maybe more power and emit more greenhouse gas emissions than we had thought,” said Eric Masanet, who researches emerging environmental technologies at the University of California, Santa Barbara.
+
+Whether data centers’ growing greenhouse gas emissions represent an acceptable environmental cost should hinge on how useful A.I. proves to be, said Andy Masley, an independent researcher who analyzes the environmental effects of data centers.
+
+“I don’t really think it makes sense to look at an industry and just say, ‘Oh, because it’s growing and it’s going to make up a meaningful percentage share of American emissions, that must mean it’s bad,’” Mr. Masley said. “Part of the reason they’re emitting so much is just that they’re being used by so many people.”
+
+As the number of users grows, so will the carbon footprint. While the study represents the most thorough accounting to date of data centers’ emissions and electricity consumption, it is also already outdated: Since the study period ended on May 1, 2025, at least 250 more data centers have come online, according to Cleanview’s data.

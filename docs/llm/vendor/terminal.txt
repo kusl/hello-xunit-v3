@@ -1,9 +1,19 @@
 kushal@fedora:~/src/dotnet/HelloXUnit$ cd /home/kushal/src/dotnet/HelloXUnit; git status; time bash export.sh; time dotnet list package; time dotnet list package --outdated; time dotnet run --project CSharpConsoleApp/CSharpConsoleApp.csproj > /home/kushal/src/dotnet/HelloXUnit/docs/llm/vendor/nytimes.txt
 On branch master
-Your branch is ahead of 'origin/master' by 3 commits.
+Your branch is ahead of 'origin/master' by 4 commits.
   (use "git push" to publish your local commits)
 
-nothing to commit, working tree clean
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	CSharpConsoleApp/nytimes/2026/11/10/
+	CSharpConsoleApp/nytimes/2026/11/12/
+	CSharpConsoleApp/nytimes/2026/11/13/
+	CSharpConsoleApp/nytimes/2026/11/14/
+	CSharpConsoleApp/nytimes/2026/11/15/
+	CSharpConsoleApp/nytimes/2026/11/16/
+	CSharpConsoleApp/nytimes/interactive/2026/11/16/
+
+nothing added to commit but untracked files present (use "git add" to track)
 Starting project export...
 Project Path: /home/kushal/src/dotnet/HelloXUnit
 Output File:  /home/kushal/src/dotnet/HelloXUnit/docs/llm/dump.txt
@@ -33,12 +43,12 @@ Export completed successfully!
 Output file: /home/kushal/src/dotnet/HelloXUnit/docs/llm/dump.txt
 Total source size: 0.17 MB across 19 files
 
-real	0m0.401s
-user	0m0.219s
-sys	0m0.222s
+real	0m0.415s
+user	0m0.230s
+sys	0m0.215s
 Restore complete (0.2s)
 
-Build succeeded in 0.2s
+Build succeeded in 0.3s
 Project 'CSharpClassLibrary' has the following package references
    [net11.0]: No packages were found for this framework.
 Project 'CSharpConsoleApp' has the following package references
@@ -51,12 +61,12 @@ Project 'CSharpUnitTests' has the following package references
    > xunit.v3                       4.0.3       4.0.3   
 
 
-real	0m1.396s
-user	0m0.874s
-sys	0m0.272s
+real	0m1.484s
+user	0m0.857s
+sys	0m0.295s
 Restore complete (0.1s)
 
-Build succeeded in 0.1s
+Build succeeded in 0.2s
 
 The following sources were used:
    https://api.nuget.org/v3/index.json
@@ -65,24 +75,14 @@ The given project `CSharpClassLibrary` has no updates given the current sources.
 The given project `CSharpConsoleApp` has no updates given the current sources.
 The given project `CSharpUnitTests` has no updates given the current sources.
 
-real	0m1.234s
-user	0m0.889s
+real	0m1.295s
+user	0m0.929s
 sys	0m0.251s
 
-real	0m4.017s
-user	0m11.008s
-sys	0m1.135s
+real	0m4.016s
+user	0m10.948s
+sys	0m1.391s
 kushal@fedora:~/src/dotnet/HelloXUnit$ 
-
-
-
-
-
-
-
-
-
-
 
 
 

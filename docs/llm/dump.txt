@@ -1,10 +1,10 @@
 ===============================================================================
 PROJECT EXPORT
-Generated (UTC): 2026-11-16 23:52:08
+Generated (UTC): 2026-11-17 00:01:30
 Project Path:    /home/kushal/src/dotnet/HelloXUnit
-Git Commit:      af8d2c80a089869a7c682df90b3c866fc0c380ef
+Git Commit:      64e2debdcdf75dbaeee32f5298062984ac4bf056
 Git Branch:      master
-Git Dirty:       no
+Git Dirty:       yes (uncommitted changes are included below)
 .NET SDK:        11.0.100-rc.3.26522.148
 Files Exported:  19
 ===============================================================================
@@ -5201,9 +5201,9 @@ dotnet stryker "$@"
 
 
 ===============================================================================
-EXPORT COMPLETED (UTC): 2026-11-16 23:52:08
+EXPORT COMPLETED (UTC): 2026-11-17 00:01:30
 Total Files Exported:   19
 Total Source Size:      0.17 MB (176968 bytes)
 Output File:            /home/kushal/src/dotnet/HelloXUnit/docs/llm/dump.txt
 ===============================================================================
-DUMP SHA256 (of all lines above this one): 30e269693e77f45aa6270be00be6e056f06fd748d0b1f8c20bdbbaaae016aa3e
+DUMP SHA256 (of all lines above this one): 51f6b3bb18463c5ba6e2ead5e751b0cf698ab369894e54181f97f52dd937f259
