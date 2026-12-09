@@ -1,0 +1,50 @@
+================================================================================
+megaspeed-nvidia-ai-chips-servers-china.html
+Source: PreloadedData  Paragraphs: 16  Words: 685/687
+================================================================================
+
+SUMMARY
+
+A Chinese electronics executive working on behalf of Megaspeed illegally diverted Nvidia’s high-powered A.I. chips to China, federal prosecutors in New York said in an indictment unsealed on Tuesday. The updated filing is the first time federal prosecutors have explicitly singled out Megaspeed, a cloud computing company based in Singapore, over what they said was its role in diverting chips to China. According to the indictment, Mr. Shao violated U.S. export control laws, financing the acquisition of servers with Nvidia chips for Megaspeed and its customers, and coordinating their shipment to China.
+
+ARTICLE
+
+Prosecutors Name Megaspeed in Scheme to Divert Nvidia Chips to China
+An executive was accused of working on Megaspeed’s behalf to divert Nvidia chips, in the first criminal charges since revelations of Nvidia’s chief executive’s affair with a suspected Chinese intelligence asset.
+By Devlin Barrett
+Published 2026-12-08 16:40 UTC
+https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html
+
+A Chinese electronics executive working on behalf of Megaspeed illegally diverted Nvidia’s high-powered A.I. chips to China, federal prosecutors in New York said in an indictment unsealed on Tuesday.
+
+The indictment against the executive, Shuwei Shao, known as Sam, adds to the charges the Justice Department unveiled in March, when it accused three others of scheming to smuggle sensitive technology in violation of export control laws.
+
+The updated filing is the first time federal prosecutors have explicitly singled out Megaspeed, a cloud computing company based in Singapore, over what they said was its role in diverting chips to China.
+
+It is also the first criminal charge to be filed after revelations that the chief executive of Nvidia, Jensen Huang, had an affair with Alice Huang, a top official at Megaspeed whom U.S. authorities suspected of being a Chinese intelligence asset. Her ties to Mr. Huang have fueled questions over China’s access to American chips like Nvidia’s as the two countries vie for dominance in the artificial intelligence race.
+
+Details in the charging document underscore the extent to which Megaspeed and Ms. Huang are a focus in criminal investigations. Besides the indictment in New York, federal prosecutors are pursuing a criminal investigation into Megaspeed in Northern California, The New York Times has reported. At the same time, Attorney General Todd Blanche has repeatedly insisted that Mr. Huang and Nvidia are not under investigation and do not pose a risk to national security.
+
+Nvidia said in a statement on Tuesday that the company was “cooperating with the U.S. government and law enforcement to aid its work on this matter.”
+
+According to the indictment, Mr. Shao violated U.S. export control laws, financing the acquisition of servers with Nvidia chips for Megaspeed and its customers, and coordinating their shipment to China. Mr. Shao’s companies acted as a front to conceal that the material was sent to customers in China, prosecutors say.
+
+The indictment filed in March focused primarily on actions related to Super Micro, a company in the United States, though the company was unnamed. Even as Super Micro remains unnamed, the updated indictment zeros in much more on Megaspeed and replaces references to “artificial intelligence” with “super intelligence,” in keeping with President Trump’s insistence on changing government terminology.
+
+According to the indictment, Mr. Shao worked on behalf of Megaspeed, which “purports to provide legitimate cloud computing services but also facilitates the diversion of export-controlled” technology to China.
+
+As a chief executive of a Chinese electronics company, Mr. Shao was “affiliated with Megaspeed and the Chinese military,” the indictment said, but his business connections and associations with the companies often served “as a front to procure export-controlled servers and divert them to China for the benefit of Megaspeed and its China-based customers.”
+
+In October 2025, one of the alleged conspirators texted Mr. Shao a screenshot of a Times article about Megaspeed detailing how it was drawing scrutiny in Washington over its business and its association with Nvidia. “Shao responded with a sobbing emoji,” the indictment said.
+
+The indictment describes meetings and text conversations that prosecutors say were part of the scheme to divert Nvidia chips to China. The charging document does not mention Ms. Huang by name. But it appears to refer to her multiple times as “Owner-1,” a Megaspeed executive who “stepped down as controlling director and managing director, but maintained a leadership role at the company and continued to work with” Mr. Shao.
+
+In April 2025, one of the defendants texted Mr. Shao, “I want a picture of the beautiful boss,” and Mr. Shao replied by sending “a group photo that included Owner-1,” according to the indictment.
+
+In October, one of the defendants in the case related to Super Micro, Ting-Wei Sun, pleaded guilty to conspiring to violate the Export Control Reform Act and smuggle goods from the United States.
+
+As part of his plea deal, Mr. Sun agreed to “cooperate fully” with law enforcement. The authorities have said Mr. Sun, a consultant, conspired with executives at Super Micro as part of the alleged scheme to divert Nvidia chips.
+
+Mr. Sun’s lawyer, James Benjamin, declined to comment.
+
+Matthew Goldstein contributed reporting.

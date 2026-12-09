@@ -1,0 +1,60 @@
+================================================================================
+nvidia-megaspeed-huang-china-mss.html
+Source: PreloadedData  Paragraphs: 21  Words: 992/993
+================================================================================
+
+SUMMARY
+
+Multiple executives at Megaspeed, the Singapore-based company at the center of the Nvidia scandal, maintained contact with China’s premier spy agency, according to U.S. officials with direct knowledge of American intelligence reports. The intelligence suggests a broader level of engagement between Megaspeed and China’s Ministry of State Security, going beyond the contacts the spy agency had with Alice Huang. Ms. Huang was a top official at Megaspeed, and her affair with Jensen Huang, a co-founder of Nvidia, turned up in U.S. intelligence collection.
+
+ARTICLE
+
+Executives at Nvidia Customer Were in Contact With China’s Spy Agency
+U.S. intelligence shows multiple people at Megaspeed, not just Alice Huang, were in contact with China’s Ministry of State Security, suggesting a deeper relationship than previously known.
+By Jonathan Swan, Julian E. Barnes and Maggie Haberman
+Published 2026-12-08 14:48 UTC
+https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html
+
+Multiple executives at Megaspeed, the Singapore-based company at the center of the Nvidia scandal, maintained contact with China’s premier spy agency, according to U.S. officials with direct knowledge of American intelligence reports.
+
+The intelligence suggests a broader level of engagement between Megaspeed and China’s Ministry of State Security, going beyond the contacts the spy agency had with Alice Huang. Ms. Huang was a top official at Megaspeed, and her affair with Jensen Huang, a co-founder of Nvidia, turned up in U.S. intelligence collection.
+
+The other executives at Megaspeed who kept in contact with the Ministry of State Security include current employees and some who subsequently left the firm, according to the U.S. officials. Some may have been working as assets of the Chinese intelligence service, the officials said. The officials did not disclose the identities of the other Megaspeed executives or the content of their conversations with China’s spy services.
+
+U.S. intelligence analysts are examining whether Megaspeed was established to obtain cutting-edge chips that could be put to use by Chinese companies, either through data centers in Southeast Asia or by diverting the chips into China.
+
+The officials cautioned that they have not seen evidence that the Ministry of State Security created Megaspeed as a front company. But in April, the minister of state security, Chen Yixin, added a new item to the agency’s longstanding list of missions: breaking through foreign restrictions on China’s access to critical technologies, A.I. foremost among them.
+
+Megaspeed bought large quantities of advanced Nvidia chips in recent years, mostly to build data centers in Southeast Asia that supply computing power to Chinese firms, including some with links to China’s military.
+
+While the Trump administration until recently allowed the sale of the advanced chips to Megaspeed as long as they were destined for Southeast Asian data centers, investigators from the Justice Department and Commerce Department have been examining whether some of the chips were diverted to China in violation of U.S. export controls.
+
+On Tuesday, federal prosecutors in New York announced that they had charged a Chinese electronics executive working on behalf of Megaspeed with illegally diverting Nvidia’s high-powered A.I. chips to China. It was the first time the Justice Department had explicitly singled out Megaspeed over what they said was its role in smuggling Nvidia’s technology.
+
+On Nov. 23, after months of pressure from the leaders of other government agencies, the Commerce Department added Megaspeed to a list of companies barred from purchasing sensitive technologies from U.S. firms without a license.
+
+As part of their inquiry, U.S. intelligence officials have focused on Kang Wei, Ms. Huang’s business partner, whom she often introduced to associates as her husband. Officials with knowledge of the intelligence have described Mr. Kang as an asset of the Chinese spy agency, the M.S.S.
+
+Since The New York Times reported in October that U.S. officials believed Ms. Huang was a Chinese intelligence asset, a succession of new revelations has rocked the company, which plays a major role in maintaining the American edge over China in the race for dominance in artificial intelligence. And the revelations have put a spotlight on the Trump administration’s backing of Nvidia and Mr. Huang, whom President Trump has repeatedly lauded and defended.
+
+Nvidia declined to comment. A representative for Megaspeed said the company was working to get to the bottom of all allegations and was in contact with and cooperating with the U.S. government. The White House and a spokeswoman for the C.I.A. did not respond to requests for comment.
+
+A spokesman for the Chinese Embassy, Liu Chang, said he was not aware of the reports of Megaspeed executives being in contact with Chinese intelligence. But he said the Chinese government had repeatedly made its position clear, disputing “allegations of so-called Chinese espionage” and that China’s technological progress was driven by its own innovation, not spying.
+
+“China firmly opposes the U.S. overstretching the concept of national security and abusing export controls,” he said. “Such practices undermine normal commercial cooperation, violate market rules and disrupt global semiconductor supply chains.”
+
+China’s laws require that citizens comply with requests from the nation’s intelligence officials. The personal risks for Chinese citizens in turning away the M.S.S. or other agencies can be high, according to experts on Chinese intelligence operations.
+
+The Times reported last month that Ms. Huang’s contacts with an M.S.S. officer ran from spring 2025 into this fall. That overlapped with her relationship with Mr. Huang and with at least part of the time frame in which Megaspeed was buying large amounts of Nvidia hardware.
+
+Mr. Trump was told more than a year ago, and then again in May by Secretary of State Marco Rubio, that intelligence agencies had concluded Ms. Huang was in contact with the M.S.S. The president chose not to intervene and invited Mr. Huang to fly to Beijing with him this spring aboard Air Force One.
+
+Since The Times article in October revealing the existence of the intelligence, Mr. Trump has said he does not know that Ms. Huang was a spy. He has said that attractive women from China tend to draw such accusations, and he gave Nvidia’s board the assurances it needed to reinstate Mr. Huang as chief executive.
+
+Mr. Huang was never given a defensive briefing to warn him about the U.S. intelligence reports on Ms. Huang, a point he has raised in public statements and in his testimony before the Senate Banking Committee last week.
+
+Mr. Trump referred several times to Mr. Huang’s “woman problems” in Oval Office meetings over the past year. Advisers said the president seemed more focused on the salacious aspect of the scandal than the national security concerns.
+
+On Saturday, John Ratcliffe, the C.I.A. director, broadly confirmed the ties between Chinese intelligence and Ms. Huang. Choosing his words carefully so as not to divulge classified information, Mr. Ratcliffe said, “That is exactly what you want, which is to identify national security concerns and make sure policymakers are aware of them.”
+
+Ana Swanson contributed reporting.

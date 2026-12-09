@@ -1,0 +1,48 @@
+================================================================================
+401k-private-credit-crypto.html
+Source: PreloadedData  Paragraphs: 16  Words: 761/757
+================================================================================
+
+SUMMARY
+
+Regulators just cleared the way for riskier investment alternatives, including private equity, private credit and cryptocurrency, to appear on American workers’ 401(k) retirement plan menus. The Labor Department, which oversees retirement plans, issued a long-anticipated rule on Tuesday that clears a path for plan overseers to vet these alternative investments in a way that makes their responsibilities clear, while helping reduce their risk of future lawsuits. It’s a win for the private investment industry, which has long lobbied to gain access to the retail investor market and the $15 trillion that sits in 401(k) and similar workplace retirement plans.
+
+ARTICLE
+
+Labor Department Finalizes Rule Allowing Riskier Investments in 401(k)s
+The rule clears a path for plan administrators to offer private credit, cryptocurrency and other alternative investments on menus for workplace retirement plans.
+By Tara Siegel Bernard
+Published 2026-12-08 22:13 UTC
+https://www.nytimes.com/2026/12/08/business/401k-private-credit-crypto.html
+
+Regulators just cleared the way for riskier investment alternatives, including private equity, private credit and cryptocurrency, to appear on American workers’ 401(k) retirement plan menus.
+
+The Labor Department, which oversees retirement plans, issued a long-anticipated rule on Tuesday that clears a path for plan overseers to vet these alternative investments in a way that makes their responsibilities clear, while helping reduce their risk of future lawsuits.
+
+It’s a win for the private investment industry, which has long lobbied to gain access to the retail investor market and the $15 trillion that sits in 401(k) and similar workplace retirement plans. Less clear is whether people saving for retirement will benefit from the chance to put their money into these alternatives, which are often more opaque and expensive, and much more challenging for regular investors to evaluate.
+
+“For the first time, we’re opening the door for everyday Americans to access the same private market investment opportunities that have traditionally only been available to pension plans and accredited investors,” Keith Sonderling, the secretary of labor, said in a statement. “This rule establishes clear standards that give retirement plans the flexibility to consider the full range of investment opportunities.”
+
+But the new rule, which is 344 pages long, has landed at a challenging time for the private equity industry, underscoring its risks. Private equity investments have underperformed the broader stock market, and private equity firms are increasingly stuck with a rapidly rising number of companies that they cannot sell or take public at the returns their investors anticipated.
+
+Though the Trump administration’s new rule focuses on increasing access to alternative investments, it actually applies much more broadly. “It helps plan fiduciaries evaluate any potential investment, not just alternative investments, and gives them regulatory clarity,” said Daniel Aronowitz, assistant secretary at the Labor Department who leads the Employee Benefits Security Administration, during a call with reporters.
+
+Plan fiduciaries — the employers or plan administrators entrusted with overseeing the plans — must adhere to a law known as ERISA, which requires them to act solely in the best interests of employees, including choosing prudent investment options.
+
+The new rule clarifies the law by outlining a way for plan overseers to meet their fiduciary obligations on any type of investment as long as they adhere to a “process-based safe harbor.” That requires them to evaluate investments using six factors, including performance, fees, complexity and liquidity (to ensure there’s enough cash on hand for participants’ withdrawals, for example), among others.
+
+When fiduciaries follow the all the requirements, the department said, they are deemed to satisfy their legal duty of prudence under the law.
+
+Nearly 47,000 public comments were filed after the department initially proposed the rule in March. Mr. Aronowitz addressed several of the criticisms, including the charge that the rule could expose retirement investors to high-risk investments like crypto.
+
+But he said the structural nature of the rule would prevent that. “Our rule would not protect a reckless plan sponsor from getting sued for cramming inappropriate products into an investment menu,” he added.
+
+Instead, he explained, investors were more likely to see a small allocation of alternative investments inside a diversified target-date fund, a type of fund whose mix of investments becomes more conservative as the investor approaches their retirement date. That could help diversify retirement portfolios even further, he said, noting that many standard funds that track indexes like the S&P 500 have become overly concentrated in technology stocks.
+
+“Diversification is the hallmark of every successful investment strategy of the last 75 years, if not time immemorial,” he said on the call. “By ignoring that fundamental financial principle, the critics have it 100 degrees wrong.”
+
+But vetting alternative investments — and ensuring they are appropriate, whether for diversity or other reasons — is far more challenging than more conventional investments like index funds. “The expertise it takes to do that analysis is definitely at a higher level,” said David Kaleda, a partner at the law firm Eversheds Sutherland who works with 401(k) plans and investment managers. Many plans considering alternatives will need to hire independent experts for guidance, he added.
+
+Barbara Roper, a longtime investor advocate and former senior adviser at the Securities and Exchange Commission, said that the text of the final rule had improved from its original proposal. But she said she still believed the fundamental premise of the regulation — based on shielding plan administrators from litigation — is “deeply flawed.”
+
+“Making it even harder than it already is to challenge investment selections on retirement plan menus will not improve outcomes for working Americans saving for retirement,” Ms. Roper added.

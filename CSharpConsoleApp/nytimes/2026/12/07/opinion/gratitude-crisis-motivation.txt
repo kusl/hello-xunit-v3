@@ -1,0 +1,52 @@
+================================================================================
+gratitude-crisis-motivation.html
+Source: PreloadedData  Paragraphs: 14  Words: 1080/1169
+================================================================================
+
+SUMMARY
+
+Yet I am thankful for small crises. The stock market, too, has had a small crisis — and one that seems to have resulted in investors taking steps to make their portfolios safer. The S&P 500 index’s almost 7 percent dip since Oct. 6 is small, historically speaking, but it has prompted investors to take a hard look at the market’s recent overreliance on A.I. stocks.
+
+ARTICLE
+
+So Your Flight Got Canceled. Be Grateful.
+Small economic crises often enable policymakers and investors to avoid bigger disasters.
+By Rebecca Patterson
+Published 2026-12-07 16:00 UTC
+https://www.nytimes.com/2026/12/07/opinion/gratitude-crisis-motivation.html
+
+It might sound tone deaf to relish a crisis, no matter the size. No one who got stuck in an airport (me included) or was unable to get cash from an A.T.M. last month was grateful. People weren’t smiling as an ousted tech executive added fuel to an equity market sell-off that weighed on retirement accounts. Yet I am thankful for small crises.
+
+These unpleasant moments often reduce the risk of much more damaging events. Think of it like getting a painful but quick vaccination instead of a potentially deadly disease. Crises can lead individuals and companies to change behaviors. They cause financial markets to set more realistic expectations, settle at more forgiving valuations and then (more often than not) recover. Policymakers can use a small crisis as an opportunity to take needed action, even when that action isn’t popular with voters. Our economy is built on wisdom learned from hard lessons. When those lessons can be learned with a small amount of pain — rather than a major recession or other collapse — we all benefit.
+
+In March 2023, growing worries about the solvency of Silicon Valley Bank led clients to withdraw more than $40 billion, about a quarter of the bank’s total deposits, in a single day, ultimately causing the bank’s closure. The crisis was not without real pain. People lost jobs, and investors lost money.
+
+At the same time, the financial system got safer. Banks and policymakers began to pay more attention to how technology was speeding up information sharing and capital flows. The Federal Reserve made itself able to act more quickly and assertively, ensuring sufficient liquidity would be available when a shock hit. Two years later, the ratio of uninsured to insured deposits held by U.S. commercial banks was significantly down from its peak in late 2021. Those changes happened because individuals and regulators got smarter, thanks to the crisis.
+
+Today changing technology is laying the groundwork for more crises. One problem we’ve begun to see is outages on websites and other digital services. In just one week in November, at least eight organizations had significant disruptions. Banks, airlines and the National Security Agency saw their work disrupted. Some outages were seemingly caused by attempts to fix vulnerabilities in digital infrastructure identified by artificial intelligence. The same technology that found these risks also increases the chance that bad forces can exploit the vulnerabilities (though none of the recent American outages have thus far been attributed to hackers).
+
+Fortunately, these disruptions have so far been short-lived. More important, they have highlighted the need for individuals, companies and governments to prepare for what could come next. Britain published a detailed checklist in October encouraging its citizens to “be ready” for outages by keeping a radio handy and stocking up on at least three days’ worth of bottled water and other items. American companies have also prepared, investing more in security infrastructure and major network patches.
+
+The stock market, too, has had a small crisis — and one that seems to have resulted in investors taking steps to make their portfolios safer. The S&P 500 index’s almost 7 percent dip since Oct. 6 is small, historically speaking, but it has prompted investors to take a hard look at the market’s recent overreliance on A.I. stocks.
+
+While the 10 largest U.S. companies — most of which are A.I.-focused — have powered a booming market, they’ve also eaten up nearly 40 percent of the S&P 500. Those stocks have potential, but investors were paying for speculative long-term returns, not steady near-term profits. As of late 2025, stocks were trading at about 22 times the profits companies expected to earn the following year, well above historical averages, which created a growing vulnerability in the near term.
+
+That began to change in October. Markets, especially the tech-focused Nasdaq, declined sharply. Inflation, a hawkish Federal Reserve and public backlash to data center construction led investors to reassess their positions. Even before the A.I. giant Nvidia’s leadership crisis, markets were retrenching. The tech sell-off around the short-lived resignation of the company’s chief executive, Jensen Huang, spread to other equity markets around the world. Many investors lost quite a lot of money.
+
+We should be grateful. While the markets are not out of the woods yet — sustained equity selling may resume and weigh on consumer and business confidence — at least the recent downturn has put equity valuations and portfolios on comparatively sounder footing. Overreliance on a handful of stocks has abated somewhat. There are signs that some investors are reducing equities holdings in favor of less-volatile government bonds, and price changes also suggest investors have moved funds from A.I. to other parts of the economy. A stock market built on a larger number of companies, with more focus on predictable earnings, should be relatively more insulated from shocks like one chief executive’s sudden resignation.
+
+The recent market air pocket has occurred against a still-solid economic backdrop. Over the past six months, the average monthly increase in nonfarm payrolls was a healthy 58,000. Americans are grumpy, according to surveys, but they generally have jobs and keep spending. Forecasts for this year’s holiday shopping expect an increase of 4 to 5 percent from last year. As long as the economy holds and consumption persists, revenues should provide a measure of support for stocks.
+
+History shows that these market sell-offs, more often than not, have reversed without causing major economic slowdowns. Often they’ve ended with year-over-year gains. From 1980 to 2025, the S&P 500 had an average intrayear fall of about 14 percent, J.P. Morgan’s research has shown.
+
+Despite that, annual returns were positive in 35 of the 46 years. That was the pattern in late 2015 into 2016. At the time, worries over collapsing oil prices, rising interest rates and China’s slowing economy pulled markets down. But investors adjusted, demanding less in equity valuations. Central banks became more dovish, and China made assurances about its economy. Recovery was fast, and though the period was painful, it taught investors and policymakers important lessons about global market linkages.
+
+A.I. is set to disrupt our economy, for good and ill, but investors and regulators can make choices that minimize its threat and keep our economy sober and healthy. We might look back at this autumn’s small crises as motivation for better policies, decisions and more secure future. If we have merely a small market downturn and some outages rather than a major recession and large-scale disruption across the digital world, we’ll end up being grateful.
+
+Rebecca Patterson is an economist and a senior fellow at the Council on Foreign Relations. She is an author of “Investment Wisdom for Our Friends and Loved Ones” and the host of the podcast “The Spillover.”
+
+Source photographs by Jim Heimann Collection and Hulton Archive, via Getty Images.
+
+Looking to give back this holiday season? Consider The Times Communities Fund, which is working with nonprofits that help through education.
+
+Follow the New York Times Opinion section on Facebook, Instagram, TikTok, Bluesky, WhatsApp and Threads.

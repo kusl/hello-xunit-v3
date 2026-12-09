@@ -1,0 +1,80 @@
+================================================================================
+spacex-ai-data-center-memphis-pollution.html
+Source: RenderedHtml  Paragraphs: 32  Words: 1518
+================================================================================
+
+SUMMARY
+
+A fleet of natural gas turbines powering SpaceXSI’s massive artificial intelligence data center in Memphis generated a plume of pollution earlier this year that was so large it could be detected from space, according to a new study. Using observations from a NASA satellite, researchers at the Massachusetts Institute of Technology and Carbon Mapper, a nonprofit organization that uses satellites to track pollution, captured emissions from the turbines after they began operating in 2025. The turbines are located in Southaven, Miss., just across the state line from SpaceXSI’s Colossus 2 data center in Tennessee, believed to be the largest data center by power capacity currently operating in the United States.
+
+ARTICLE
+
+Pollution Surged at Elon Musk’s Giant Data Center, Satellite Data Shows
+The SpaceXSI data center in Tennessee may be the largest in the U.S. by power capacity. Researchers tracked emissions from the turbines used to power it.
+By Harry Stevens and Hiroko Tabuchi
+Published 2026-12-08 20:05 UTC
+https://www.nytimes.com/interactive/2026/12/08/climate/spacex-ai-data-center-memphis-pollution.html
+
+A fleet of natural gas turbines powering SpaceXSI’s massive artificial intelligence data center in Memphis generated a plume of pollution earlier this year that was so large it could be detected from space, according to a new study.
+
+Using observations from a NASA satellite, researchers at the Massachusetts Institute of Technology and Carbon Mapper, a nonprofit organization that uses satellites to track pollution, captured emissions from the turbines after they began operating in 2025.
+
+The turbines are located in Southaven, Miss., just across the state line from SpaceXSI’s Colossus 2 data center in Tennessee, believed to be the largest data center by power capacity currently operating in the United States.
+
+The satellite measurements showed that before the turbines began operating, levels of nitrogen dioxide around the Southaven site were low. Nitrogen dioxide, a pollutant formed when natural gas exhaust reacts with the air, is regulated by the Clean Air Act because it is linked to respiratory illnesses, heart disease and premature death.
+
+After the turbines came online, a plume of nitrogen dioxide emerged over the power plant and spread over residential areas and across the state line toward Memphis neighborhoods and schools. The plume grew over eight months, as measured by the satellite.
+
+Pollution from Colossus 2 has been of particular concern because of the way SpaceXSI set up the power supply for the data center. Rather than wait years to connect to the electric grid, the company opted to generate its own electricity to power its data hub, a route followed by other technology giants racing to build A.I. infrastructure.
+
+But when SpaceXSI couldn’t quickly deploy standard gas-fired turbines, it turned to dirtier, temporary turbines to fill the gap.
+
+The company rolled in 69 trailer-mounted portable turbines, 55 of which lacked emissions-control equipment that could catch much of the pollution before it was vented into the air. In August 2025, it acquired the first of the turbines, characterizing them as “mobile sources” of pollution. That meant they would not need pollution controls required by the Clean Air Act.
+
+That distinction sparked an outcry from people who live near the data center, and a lawsuit brought by the N.A.A.C.P. claims that SpaceXSI was illegally running turbines without proper permits. Boxtown, Tenn., a neighborhood close to the data center, was founded by freed slaves in the 1860s. In an unusual move, the Trump administration intervened in the federal lawsuit to side with SpaceXSI and argue that communities have no right to bring such a legal challenge. The case is pending.
+
+Last month, SpaceXSI said it had connected the site to the Tennessee Valley Authority electrical grid and had begun transitioning to permanent turbines with modern emissions controls. But it is not clear how much power it is continuing to draw from the temporary turbines.
+
+The satellite observations highlight the environmental toll of the race to power A.I. The pressure is only growing. An estimated 74 gas-burning plants are planned to power U.S. data centers, totaling more than 140 gigawatts of new capacity, with some companies even turning to converted jet engines to get online faster. There is no reliable public count of the number of portable generators that may already be running nationwide.
+
+Unlike on-the-ground measurement tools, satellites can’t directly detect a power plant’s emissions of nitrogen oxides, or NOx, the family of gases to which nitrogen dioxide belongs. Instead, they measure sunlight reflecting off the ground, which allows researchers to spot the chemical fingerprint of nitrogen dioxide. By combining those measurements with modeled wind speeds and knowledge of how gases react in the air, scientists can work backward to figure out how much NOx is pouring from a power plant.
+
+Because the estimate comes from satellite observations, it carries some uncertainty. But even at the low end of the study’s range, the plant would rank among the 14 largest power plant NOx emitters in the country. And the uncertainty could mean the study’s findings are underestimates: “Actual emissions could be even higher,” said Da Pan, an atmospheric chemist at Georgia Tech who was not involved in the study.
+
+SpaceXSI, formerly SpaceXAI, did not respond to multiple requests for comment. The company is a subsidiary of Elon Musk’s rocket and satellite company SpaceX. (The New York Times is suing SpaceXSI over alleged copyright violations.)
+
+On the ground in Southaven, the health risks have quickly become personal.
+
+Taylor Logsdon, a mother of three who lives less than half a mile away from the plant, said two of her children have developed respiratory problems in the months since SpaceXSI’s temporary turbines began running.
+
+Readings from the NASA satellite show that average nitrogen dioxide levels surrounding her home were more than twice as high during the period from April through August 2026, when the temporary turbines appeared to be operating at their peak capacity, as they were during the same four months in 2025.
+
+The satellite measures a column of air extending from the surface of Earth up to about six miles high; concentrations on the ground, where humans may interact with pollutants, are highly dependent on weather conditions.
+
+In court filings responding to the N.A.A.C.P. lawsuit, SpaceXSI disputed claims that its turbines are degrading local air quality, citing a consultant’s analysis showing that public ground-level air monitors operated by regulatory agencies have not recorded significant pollution spikes.
+
+But ground monitors positioned miles away from the plant could miss an exhaust plume carried aloft by prevailing winds, said Daniel Varon and Kevin Gauld, the two M.I.T. scientists who co-authored the study. They have been retained as experts by the plaintiffs.
+
+The Trump administration has urged the federal court in Mississippi to throw out the N.A.A.C.P.’s case. The administration said the legal challenge threatened to shut off the power supply driving A.I. innovation and asserted that the federal government had the authority to stop such environmental lawsuits.
+
+The Environmental Protection Agency is expected to soon propose a rule that would reclassify portable turbines as mobile sources exempt from Clean Air Act permitting requirements, essentially formalizing the loophole SpaceXSI exploited.
+
+Ms. Logsdon said the turbines’ relentless hum frequently keeps her children awake at night and leaves them too exhausted for school. Backyard family barbecues, once a routine part of their lives, have stopped altogether.
+
+“Now we try not to come outside much,” Ms. Logsdon said. “I just don’t want us to breathe this in.”
+
+Colossus 2 requires a gargantuan amount of electricity. Its exact power consumption is unknown, though Mr. Musk posted on X over the weekend that its computing power would roughly double, to about 2.5 gigawatts, within 30 days. The air-pollution study cited an estimate of nearly one gigawatt for the period it examined.
+
+Under a July 2026 agreement, Mississippi regulators allowed SpaceXSI to continue running the portable turbines as long as the company retired them by July 2027, with the first 11 units scheduled for deactivation in August 2026. In late November, Mr. Musk announced that the Colossus 2 data center was set to receive almost a gigawatt of additional power from the local grid. The mayor of Southaven, Darren Musselwhite, confirmed at a public meeting last week that the site was winding down all but 21 of its 69 temporary turbines, and that by the end of December, only a dozen mobile turbines would be active.
+
+Jan Schaefer, a spokeswoman for the Mississippi Department of Environmental Quality, said that it did not consider SpaceXSI to be in violation of air pollution regulations because they only applied to the permanent turbines that were not yet installed, not the temporary portable ones that were actually operating. The state placed no emissions caps on the temporary turbines.
+
+If all the temporary turbines had operated with standard emissions-control equipment, pollution levels would have been too low to be detectable by the NASA satellite, the study’s authors said.
+
+In December 2025, four months after the first temporary turbines arrived at the Southaven site, emissions of NOx jumped to 530 kilograms per hour, then continued to climb sharply in 2026 as more mobile turbines came online. By comparison, smokestack monitors at the nearby Tennessee Valley Authority power plant, a permanent facility equipped with modern pollution controls, recorded average emissions of just 21 kilograms per hour over the study period.
+
+After February 2026, emissions from the turbines averaged roughly 870 kilograms per hour, and they had risen to about 1,250 kilograms per hour by the end of the study’s analysis window in August. That average output is roughly 19 times the maximum hourly rate allowed under the permit for the 41 permanent turbines, according to the study.
+
+Dr. Pan, the atmospheric chemist who was not involved in the study, called its conclusions fundamentally sound. He noted that a small proportion of the detected NOx could be coming from heavy-duty vehicles and equipment that still swarm the site, but said that didn’t change the main conclusion.
+
+The researchers’ findings, published Tuesday in the journal Proceedings of the National Academy of Sciences and presented at the American Geophysical Union meeting in San Francisco, offer the first space-based measurement of air pollution from gas power plants built for data centers.

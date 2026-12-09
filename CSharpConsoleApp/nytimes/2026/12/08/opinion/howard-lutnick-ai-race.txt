@@ -1,0 +1,52 @@
+================================================================================
+howard-lutnick-ai-race.html
+Source: PreloadedData  Paragraphs: 15  Words: 1081/1160
+================================================================================
+
+SUMMARY
+
+Whoever has access to the best artificial intelligence chips, and the most of them, will be able to train the best models, will have the best cyberdefenses and will win in the next generation of warfighting. If you believe, as I do, that America should win that competition, you wouldn’t weaken export controls to sell China advanced A.I. chips, unless reasons beyond national and economic security were involved. The administration must also prevent Chinese companies from renting chips in American data centers.
+
+ARTICLE
+
+Blame Howard Lutnick
+Export controls don’t work unless you enforce them.
+By Gina Raimondo
+Published 2026-12-08 10:03 UTC
+https://www.nytimes.com/2026/12/08/opinion/howard-lutnick-ai-race.html
+
+Whoever has access to the best artificial intelligence chips, and the most of them, will be able to train the best models, will have the best cyberdefenses and will win in the next generation of warfighting. The stakes of this race for the highest quantity and quality of chips — collectively known as “compute” — could not be higher.
+
+Yet for reasons that remain unclear, the Commerce Department under Secretary Howard Lutnick has wasted two years of precious time risking America’s A.I. lead in pursuit of short-term market gains for the leading American chipmaker, Nvidia. That is a dereliction of duty. Congress and the Trump administration must urgently find out what went wrong and repair the damage.
+
+America’s superior chips are the reason A.I. is improving at breakneck speed — for good and ill. Just last week, the National Security Agency warned that recent A.I. breakthroughs pose a threat to older encryption standards, and eight of America’s biggest technology companies, which rarely agree with one another, urged organizations to update those standards as soon as possible. A.I. agents from American and Chinese models alike have helped hack governments, banks and companies across the globe.
+
+Given their power, it’s not surprising that global demand for these A.I. chips vastly outstrips supply — and China sits atop the list of those seeking to obtain as many as it can. Chinese A.I. developers say that limited computing supply is the biggest constraint on their attempts to outpace the United States in A.I. development.
+
+The spy scandal that has enveloped Nvidia’s chief executive, Jensen Huang, has blown open the extent of China’s illicit chip smuggling, raising the possibility that American national security can be sold for a price. Restricted Nvidia chips reportedly have even been used to train a Chinese satellite that was sold to Iran and used to target American military bases. They have been found in Ukraine, inside Russian attack drones mounted to Chinese circuit boards.
+
+Computational power is our most powerful advantage over China in the global A.I. race. If you believe, as I do, that America should win that competition, you wouldn’t weaken export controls to sell China advanced A.I. chips, unless reasons beyond national and economic security were involved.
+
+As the secretary of commerce, I led the last administration’s work to develop an export-control regime and A.I. strategy for the country. We passed the bipartisan CHIPS Act and started making A.I. chips on American soil. We made it much harder for China to buy chip-making equipment and chips, including Nvidia’s advanced H200s and Blackwells. We limited China’s ability to get those chips from other countries and issued a rule to prevent China from remotely gaining access to them in data centers located in other countries, though the Trump administration rescinded it before the rule could take effect.
+
+Export controls don’t work unless you make them stick, so we also ramped up enforcement and opened investigations into potential Chinese front companies, including Megaspeed. Naturally, companies like Nvidia lobbied against these measures, saying they hurt the bottom line. My job was to protect America, even if it meant saying no to powerful business leaders in our country.
+
+These policies have long had bipartisan support, and I hoped the new administration would continue them, closing gaps as the technology evolved and as China found new ways around our restrictions. That didn’t happen.
+
+Over the past two years, Mr. Lutnick’s Commerce Department allowed Nvidia to export H200s to China in return for a 25 percent cut of the sales — an extraordinary scheme that literally put a price on American national security. Nvidia and Chinese companies provided feedback and edits on the rule allowing those exports. The Commerce Department rescinded the rules that made it easier to track American chips and stalled another that cracked down on Chinese diversion, putting it into effect only weeks ago as the Nvidia controversy erupted.
+
+During this time, China built what may be the world’s largest and most sophisticated global smuggling network to evade U.S. export controls. President Xi Jinping may play it cool in public, but behind closed doors, he and his ministers were particularly focused on export controls, consistently pressing me and my team to “negotiate.” No wonder: Powerful A.I. bolsters the Chinese military and its surveillance state and has trained models that have proved powerful enough to target 1,200 websites in a matter of weeks.
+
+The United States should not negotiate our national security with China, for any price. American companies are among the most innovative and profitable in the world, and that is a good thing. We sell all kinds of non-A.I. chips to China when they don’t pose security risks, and we should. But letting Chinese models use our A.I. expertise threatens our innovation ecosystem and will shrink our lead in the A.I. race. When companies lobby for policies that prioritize their short-term share prices over the safety and security of Americans, policymakers have an obligation to say no.
+
+The past two years of A.I. commercial promiscuity in Washington and Silicon Valley raise questions that must be answered urgently. Why is one of Nvidia’s “core strategic partners” in Southeast Asia a company partly owned by the Chinese government, whose subsidiary posted an ad offering access to advanced Blackwell chips on LinkedIn? How did other Blackwell chips end up in a Shanghai data center linked to Megaspeed’s founder? And why did the Commerce Department reportedly override a statutorily mandated interagency process to approve chip licenses for blacklisted Chinese entities?
+
+As we seek answers, we must also repair the damage. Evidence shows that export controls on A.I. chips gave us a substantial lead over China; strengthening them would help extend it. The administration must also prevent Chinese companies from renting chips in American data centers. And A.I. companies must be pushed to address adversarial distillation — the process by which Chinese companies rip off American models to improve their free, open ones. None of this is a panacea, but it would buy America months of lead time, which will be crucial as we wrestle with how to ensure this technology is developed safely and its benefits are felt by all, not just a few.
+
+China is playing for keeps. It is willing to withstand short-term pain for long-term gain. Our leaders cannot even withstand a short-term market dip. These are complex problems, and finding real solutions will require getting serious and engaging honestly with industry. Most of all, it requires putting principle ahead of profit, for the good of the country.
+
+Gina Raimondo served as the governor of Rhode Island from 2015 to 2021 and as the secretary of commerce from 2021 to 2025. She is a chair and the chief executive of RaiseUS, a nonprofit focused on A.I. and the U.S. work force.
+
+Looking to give back this holiday season? Consider The Times Communities Fund, which is working with nonprofits that help through education.
+
+Follow the New York Times Opinion section on Facebook, Instagram, TikTok, Bluesky, WhatsApp and Threads.

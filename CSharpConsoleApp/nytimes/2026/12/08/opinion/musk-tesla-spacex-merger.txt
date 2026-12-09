@@ -1,0 +1,56 @@
+================================================================================
+musk-tesla-spacex-merger.html
+Source: PreloadedData  Paragraphs: 17  Words: 1116/1177
+================================================================================
+
+SUMMARY
+
+Elon Musk’s long-simmering plan to construct the world’s most valuable company, with him at the helm, just hit a wall: His carmaker, Tesla, and his rocket company, SpaceX, ended merger discussions because they couldn’t come to terms. Both companies have roughly the same value (Tesla at $1.45 trillion and SpaceX at $1.75 trillion), which is why many on Wall Street thought a merger of equals, more or less, was inevitable. The valuations of Tesla and SpaceX are crazy.
+
+ARTICLE
+
+The Bizarre Math Behind Elon Musk’s Grandest Plan
+Merging SpaceX with Tesla never made sense.
+By Gary Sernovitz
+Published 2026-12-08 10:03 UTC
+https://www.nytimes.com/2026/12/08/opinion/musk-tesla-spacex-merger.html
+
+Elon Musk’s long-simmering plan to construct the world’s most valuable company, with him at the helm, just hit a wall: His carmaker, Tesla, and his rocket company, SpaceX, ended merger discussions because they couldn’t come to terms. The only sticking point specifically mentioned by the Tesla special committee negotiating the merger was how much each company was worth.
+
+The math is simple on the face of it. Both companies have roughly the same value (Tesla at $1.45 trillion and SpaceX at $1.75 trillion), which is why many on Wall Street thought a merger of equals, more or less, was inevitable. Unfortunately, that elegant solution ignores the fact that neither company’s valuation makes obvious sense. By my math, the companies are valued less on their actual current operations (Tesla has clearly been struggling for some time) than on what you might call the Elon Musk premium — a staggering bonus for his ideas and ability to attract gobs of attention.
+
+This raised the inevitable question: If much of Tesla’s and SpaceX’s value was attributable to Mr. Musk’s genius, how, exactly, would their merger double that genius? Maybe the company boards couldn’t come up with a number for a combined Tesla and SpaceX because no man could be worth what the market math demanded.
+
+Mr. Musk built the core of his two businesses, carmaking and rocket launching, in areas conventional wisdom had deemed impossible. And at least some of his wealth and power comes from an aura that he’ll continue to do things in business no one else can. If questions are being raised about this belief, perhaps we are entering a period in which he is becoming mortal again. This would benefit us all.
+
+The valuations of Tesla and SpaceX are crazy. They always have been. Tesla trades at about 250 times its estimated net income for this year. SpaceX trades closer to 300 times its income (which became positive just last quarter). Those sorts of multiples are usually given only to small start-ups in the first breath of enthusiasm. Tesla and SpaceX are huge companies a couple of decades old.
+
+SpaceX and Tesla are now strange conglomerates. Tesla makes most of its money as a car company, though it doesn’t seem to have much enthusiasm for making cars anymore; Mr. Musk focuses more on its battery business, nascent robotaxi business and incipient robot operations. SpaceX is a rocket-launching business, a mobile connectivity business with 13.6 million customers, a neocloud business providing data center services and an A.I. services business. There are other bits and bobs in the companies, like X, charging stations and rooftop solar.
+
+It’s hard to value these businesses in conventional ways, by looking at future revenue and profits, because Mr. Musk’s storytelling of their uncapped potential is often echoed by bankers and research analysts salivating at the potential for fees from his companies. But for each of these businesses, there are other companies that are doing the same things and are valued by the market conventionally, without a Musk premium.
+
+You will get into loud arguments with your friends over whether a comparable business to a Musk operation is better, stodgier, dying, also overvalued, rightly valued or properly poised for the age of artificial intelligence and robot overlords. But here’s my best guess:
+
+I calculate that Tesla’s four main businesses are together worth about a half trillion dollars. I got there by valuing each business as worth as much as or more than its market-leading rival — for example, valuing Tesla’s car operation as richly as BYD, even though BYD sells nearly three times as many cars as Tesla does. Doing the same type of math with SpaceX’s main competitors results in something closer to $600 billion.
+
+That means that when you add up all the parts — generously to Musk and fairly, I believe — the market is awarding Tesla and SpaceX about a trillion dollars each in Musk premium.
+
+That’s a mind-boggling amount of money. It is also remarkable that despite some fairly significant missteps on Mr. Musk’s part, the market seems to simply ignore his business ideas gone south (Cybertruck et al.), promises unkept and time spent away from the office tweeting, fathering children and meddling in politics.
+
+During the merger negotiations, the companies’ boards almost certainly didn’t dwell on how crazy the Musk premiums were at the companies. Instead, they had to wrestle with whether a combined company should get both premiums.
+
+To judge that, we need to understand the Musk premium itself. It’s based on three things. First is a belief by investors that a Musk company will be way more valuable in the future than a comparable larger business today because it will triumph in the market. Musk fans will argue that comparing Starlink with Verizon, for instance, is like comparing streamers with DVDs. They will tell you that you can’t compare the Tesla robot business with any other company’s because we will all one day have two Tesla robots in our homes — one for the workweek and one on weekends.
+
+The second component of the Musk premium is his ability to create businesses. The valuations of Tesla and SpaceX implicitly assume the companies will benefit from whatever Mr. Musk comes up with next. Personal helicopters! Immortality! Yet how does he double his successful ideas if the companies combine? It seems that he won’t, which means the option value for new ideas embedded in one of the businesses simply disappears.
+
+The final component of the Musk premium relates to stock market dynamics. Shares of Musk companies often have more buyers than sellers because of the Musk fans who believe in him, fervently, or at least in the staying power of stocks associated with him. But it’s an open question whether those stans would have had double the ardor — however you’d calculate that — to push the larger company’s stock higher, regardless of operating facts.
+
+This week, as the investing world mourns Warren Buffett, we remember that his Berkshire Hathaway was just as complicated as a merged SpaceX-Tesla company would have been. But while Mr. Buffett also had an aura of genius, investors usually valued his company by more or less adding up its parts: the cash, the shares in Apple, See’s Candies, GEICO and so on. Sometimes the market value was less than its parts. At no point did people say the company should have been worth twice as much as its businesses because of Mr. Buffett’s possible future achievements.
+
+Perhaps the boards of Tesla and SpaceX, as they discussed the merger, finally had to face up to why those two companies were worth so much. Around $2 trillion of combined Musk premium is a lot of money for one man’s reputation.
+
+Gary Sernovitz is a writer and former private equity executive based in New Orleans. His most recent book is “The Counting House.”
+
+Looking to give back this holiday season? Consider The Times Communities Fund, which is working with nonprofits that help through education.
+
+Follow the New York Times Opinion section on Facebook, Instagram, TikTok, Bluesky, WhatsApp and Threads.

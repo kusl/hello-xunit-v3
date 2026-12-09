@@ -1,0 +1,62 @@
+================================================================================
+china-us-artificial-intelligen…-cyberwarfare-encryption.html
+Source: PreloadedData  Paragraphs: 21  Words: 1334/1395
+================================================================================
+
+SUMMARY
+
+He once told me, “If you ever see a long line outside of a bank, get in it.” I have been thinking about it because I’ve started to worry that soon I am going to walk by a bank and see a line of people trying to get their money out — because the bank’s A.T.M. system is down — and I am going to take Buffett’s advice and get in it. The good news is that some of America’s biggest tech, retail and finance companies have been using A.I. to find critical software vulnerabilities that they could not see before and plug them before hackers using A.I. exploit them.
+
+ARTICLE
+
+The A.I. Emergency Is Here: Break Glass Now
+Our critical infrastructure faces a double threat from A.I.: rogue agents causing harm and forcing the digital locks that protect it.
+By Thomas L. Friedman
+Published 2026-12-08 22:15 UTC
+https://www.nytimes.com/2026/12/08/opinion/china-us-artificial-intelligence-cyberwarfare-encryption.html
+
+Warren Buffett had many funny sayings, but this week I’ve been thinking about my personal favorite. He once told me, “If you ever see a long line outside of a bank, get in it.” I have been thinking about it because I’ve started to worry that soon I am going to walk by a bank and see a line of people trying to get their money out — because the bank’s A.T.M. system is down — and I am going to take Buffett’s advice and get in it.
+
+I am not a scaremonger, but as readers of this column know, I have been focusing over the past two years on the fact that the most powerful A.I. tools have already escaped from the frontier labs and that the smaller open-weight models are being gutted of their internal controls and easily repurposed to enable sophisticated hacking by individuals. Therefore, it is vital that the United States and China collaborate on a system to defend the world’s critical infrastructure, including water, electricity and banking.
+
+Well, I have good news, bad news and worse news. The good news is that some of America’s biggest tech, retail and finance companies have been using A.I. to find critical software vulnerabilities that they could not see before and plug them before hackers using A.I. exploit them.
+
+The bad news is that all these software systems are supercomplex and very fragile and you can’t try to fix them quickly because if you try, you’ll usually break something. Some recent outages by Microsoft, Charles Schwab, Delta, the F.A.A. and JPMorgan Chase did not involve trying to fix buggy software discovered by A.I. But the cost and inconvenience of their relatively short outages give you a taste of what it will be like when every company, not to mention your local government, feels the need to do rapid-fire software patches and outages become widespread.
+
+These problems are global: Welcome to Australia today. As the BBC reported Tuesday morning, “Australian retail giant Woolworths has said that it has temporarily shut down online shopping and loyalty program services after detecting a suspected cyberattack.” The company’s main supermarket website was offline for much of the day, although brick-and-mortar stores stayed open. “Also on Tuesday, the country’s government-owned postal service was hit by a cyberattack exposing five million customers’ personal data,” the BBC said.
+
+The post office!
+
+This is not the worst news. The worst news is a whole new shared risk highlighted by the U.S. National Security Agency last week. The N.S.A. declared that leading A.I. companies had disclosed “recent discoveries that impact the security of some cryptographic systems currently in use” and told operators of national security systems to “immediately accelerate” their moves to new encryption standards. Immediately, Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI and Oracle issued a joint statement urging others to do so as soon as possible, too.
+
+What this means in simple terms is that A.I. models are beginning to discover ways to penetrate the digital cryptographic locks that protect everything from your brokerage account to your government’s top secrets. These aren’t software bugs; we are talking about the digital firewalls that secure global commerce, not to mention the C.I.A.’s list of spies around the world. Breaking our current encryption code wasn’t supposed to happen yet. It was supposed to happen only when quantum computing arrived at scale some years from now. But what the N.S.A. seems to be telling us is that while A.I. hasn’t broken those mathematical locks outright, it could be coming to a neighborhood near you far sooner than anyone expected.
+
+And if you were worried that the N.S.A. was exaggerating, well, on Dec. 1, The Guardian reported that in Britain, “OpenAI’s frontier model has cracked the most difficult cyberchallenge ever set by the U.K.’s A.I. Security Institute (A.I.S.I.), taking just over five hours to solve a problem that took a team of human experts five months to set.”
+
+That helps explain why Bridgewater, the big global investment firm, issued a report to its clients last week that said A.I. models are now “producing results against encryption within months,” but replacing the encryption for payments, communications and software takes years.
+
+“Until that gap closes,” Bridgewater added, “A.I. labs cannot safely release everything they can build, governments have a strong reason to take more control of frontier A.I., and there is a rising chance of a severely disruptive failure.”
+
+The Bridgewater report concluded by saying that A.I. models are “becoming so powerful so quickly that they create unacceptable risks, including by turning A.I. against the software and systems the economy runs on.” It continued, “In October, we said we were managing money based on a 1 in 3 chance of an economically destabilizing attack in the next year (i.e., a closure on the scale of a bank holiday).”
+
+Read that last sentence over very slowly. One of the most sophisticated hedge funds in the world says that there is a 1 in 3 chance of an economically destabilizing attack that could result in your getting in line at a bank where the doors won’t open and the A.T.M. won’t work. That’s what “bank holiday” means.
+
+What to do? A couple of days after the N.S.A. warning, Blaise Metreweli, the head of Britain’s MI6 spy agency, warned at a public forum in Doha, Qatar, of the “potentially catastrophic risks” from abuses of A.I. She urged the West and China to work together to make sure humans remain in control of this new superintelligence. Reuters reported that these were only her second public remarks since she became MI6’s chief.
+
+I totally agree that this problem can only be fixed through collaboration between the two A.I. superpowers — the United States and China. Unfortunately, that seems an even more remote possibility than ever in the wake of the utterly reckless affair by Nvidia’s C.E.O., Jensen Huang, with a woman suspected of being a Chinese intelligence asset and his equally reckless disregard for how his company’s chips were illicitly being funneled to China. Huang should be fired. He was committing sexual adultery and geopolitical adultery — cheating on his wife and his country — at the same time.
+
+That said, the leaders of China and America need to start realizing that we have a common enemy — global disorder — that can destabilize the whole world. That is the disorder that will come from trying to quickly fix all our software ahead of the hackers and breaking it in the process, the disorder that will come from hackers leveraging A.I. tools they have already commandeered to infiltrate our software before we can fix it and the mother of all disorders: a breakdown in encryption produced by today’s latest A.I.s before we can all transition to higher levels.
+
+In short, given the technological realities of today’s world, China and America — as the two A.I. superpowers — must be able to compete on the frontier of A.I. while collaborating on controlling its worst excesses, which threaten us both.
+
+My technology tutor Craig Mundie, the former head of research and strategy at Microsoft, argues that what is needed now is for the United States and China “to jointly develop an internet shield” that protects critical infrastructures — like water, power and banking — against A.I.-enhanced attacks.
+
+Perhaps the two governments could also agree on a formula to license both A.I. providers and A.I. users. Since you need a license to drive a car, maybe we should consider the same for using what may be the most powerful technology that humankind has invented: A.I. Such a licensing system would allow innovation and competition without slowing down A.I. development.
+
+As I have said, thinking that Beijing and Washington could collaborate this deeply may strike you as naïve. But the truly naïve thing is thinking that either of our economies will be able to operate stably if we don’t.
+
+I just hope that it doesn’t take a line a mile long outside every bank from Beijing to Boston to wake up both our countries to this reality.
+
+The Times is committed to publishing a diversity of letters to the editor. We’d like to hear what you think about this or any of our articles. Here are some tips. And here’s our email: letters@nytimes.com.
+
+Follow the New York Times Opinion section on Facebook, Instagram, TikTok, Bluesky, WhatsApp and Threads.

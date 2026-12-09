@@ -1,0 +1,74 @@
+================================================================================
+supreme-court-arizona-voter-registration.html
+Source: PreloadedData  Paragraphs: 28  Words: 1188/1191
+================================================================================
+
+SUMMARY
+
+The Supreme Court wrestled on Tuesday with whether Arizona’s voter registration laws, including those requiring proof of citizenship and allowing voter roll purges in the weeks leading up to an election, ran afoul of federal law. But it was less clear how the court might view the state’s efforts to comb its voter rolls for noncitizens, with justices across the ideological spectrum appearing to express concerns that Arizona might be violating a federal law that limits mass voter purges in the 90-day period before a federal election. To settle a previous lawsuit, Arizona elections officials agreed in 2018 that they would use motor vehicle records to register voter applicants who failed to provide proof of citizenship, enabling them to vote in both state and federal elections.
+
+ARTICLE
+
+Supreme Court Tangles Over Challenge to Arizona Voter Registration Laws
+The justices considered whether federal law prohibits state voter ID rules and efforts to purge its voter rolls in the weeks before an election.
+By Abbie VanSickle
+Published 2026-12-08 10:03 UTC
+https://www.nytimes.com/2026/12/08/us/politics/supreme-court-arizona-voter-registration.html
+
+The Supreme Court wrestled on Tuesday with whether Arizona’s voter registration laws, including those requiring proof of citizenship and allowing voter roll purges in the weeks leading up to an election, ran afoul of federal law.
+
+During more than two hours of arguments, several conservative justices appeared receptive to claims by the Republican National Committee and the Trump administration that the state could require voter applicants to prove their U.S. citizenship.
+
+But it was less clear how the court might view the state’s efforts to comb its voter rolls for noncitizens, with justices across the ideological spectrum appearing to express concerns that Arizona might be violating a federal law that limits mass voter purges in the 90-day period before a federal election.
+
+Also less evident was how a legal settlement Arizona agreed to in 2018 could play into the court’s decision. That agreement mandated that the state use motor vehicle records to confirm and register voters who lacked proof of citizenship.
+
+The court’s ruling, which is expected by the end of June or early July, could also be splintered, with justices forming different and potentially ideologically unusual alliances on each question.
+
+The tangled argument featured two lawyers making their first appearances before the court, colorful hypotheticals involving football fans and President Vladimir V. Putin of Russia, and a rhyming reference to “Green Eggs and Ham,” as the justices waded through the yearslong fight over Arizona’s voter registration requirements.
+
+The types of measures at issue in the case featured prominently in the lead-up to the November midterm elections, fueled by President Trump, who pressed his administration to find evidence of illegal voting by noncitizens. His efforts came despite little evidence that illegal immigrants vote in significant numbers.
+
+Legal experts say that a ruling upholding Arizona’s rules could lead other states to add similar requirements requiring people to show proof of citizenship when registering to vote in federal elections. It could also allow Arizona and other states to undertake new efforts to purge voter lists shortly before elections.
+
+A decision in favor of the challengers, which include voting rights organizations, tribal governments and the Democratic National Committee, could block such voter ID requirements and stymie state efforts to undertake mass purges just before elections.
+
+The dispute hinged on whether a federal elections law pre-empts Arizona’s rules. Signed into law in 1993 by President Bill Clinton, the National Voter Registration Act sets out uniform nationwide rules and requirements for maintaining voter lists for federal elections.
+
+That federal law prohibits states from systematically removing “ineligible voters” from registration rolls during the 90-day period before an election, known as the quiet period. Much of the argument on Tuesday focused on whether noncitizens could be defined as ineligible voters.
+
+Chief Justice John G. Roberts Jr. used a football analogy to suggest that he was skeptical that noncitizens could be considered ineligible voters, since they would never be allowed to vote under any circumstances.
+
+“If you have, in a football game, a fan run out in the field and catch a pass, would you say he’s an ‘ineligible’ receiver?” the chief justice posited, to laughter. “No, you wouldn’t say he’s a receiver at all. You’d say he’s a fan.”
+
+But Justice Brett M. Kavanaugh, who is likely to be a key vote in the case, appeared skeptical of efforts to purge voter lists in the weeks before an election.
+
+Questioning the lawyer for the Republican National Committee, Gilbert C. Dickey, Justice Kavanaugh suggested the quiet period had been adopted to thwart historical efforts to purge eligible voters from the rolls.
+
+Hadn’t such efforts historically “removed eligible citizens from the rolls, creating confusion in the last period” before an election, he asked.
+
+Mr. Dickey responded that the federal law was “trying to stop some systematic removals,” but that the statute didn’t extend to efforts to remove noncitizens from the rolls.
+
+In 2022, Arizona’s Republican-led legislature passed a series of measures aimed at cracking down on voter fraud. The measures were motivated by Mr. Trump’s complaints after the 2020 presidential election, when many Republicans cast doubt on his loss in Arizona even though there was no evidence of widespread fraud.
+
+One regulation requires that anyone who registers to vote must produce “satisfactory evidence of citizenship.” Another mandates that election officials conduct periodic inspections of the state’s voter rolls to look for anyone who local officials have “reason to believe” is not a citizen and to cancel the registration if citizenship cannot be confirmed.
+
+Arizona, a border state, has long been a battleground for debate over voter ID measures, and a series of court battles have played out for years over its past efforts to impose such requirements. State officials have argued that voter ID measures are necessary responses to illegal immigration, while civil rights and voter rights groups have argued that such requirements are efforts at voter suppression.
+
+The state currently has a bifurcated voter registration system, the result of a landmark case decided by the Supreme Court in 2013. In that case, the justices found that the state could not require documentary proof of citizenship, such as a birth certificate or U.S. passport, for people seeking to vote in federal elections.
+
+Writing for the majority in the case, Arizona v. Inter Tribal Council of Arizona, Justice Antonin Scalia found that Arizona must accept the same voter registration form as other states for federal elections. That form requires voters to check a box affirming they are citizens, under penalty of perjury, but does not require them to produce documentary proof.
+
+Arizona law, however, requires proof of citizenship to vote in state and local elections. For that reason, to register to vote in Arizona, applicants have two options: a state or a federal form. To vote in state and local elections, applicants must fill out the state form, which requires them to provide documentary proof of citizenship. But voters can also register using a federal form created by the U.S. Election Assistance Commission. Those voters can only take part in federal elections, such as for president or members of Congress.
+
+To settle a previous lawsuit, Arizona elections officials agreed in 2018 that they would use motor vehicle records to register voter applicants who failed to provide proof of citizenship, enabling them to vote in both state and federal elections.
+
+Following the passage of the 2022 legislation, the D.N.C., along with nonprofit organizations representing Latino and Asian American voters, sued, arguing that requiring documentary proof of citizenship to vote in presidential elections using the state form upended that compromise.
+
+In a news conference after the hearing, Juan Proaño, the chief executive of the League of United Latin American Citizens, one of the challengers in the case, said that it was not really about who is allowed to vote, but rather “how many citizens will be turned away because of paperwork.”
+
+He added: “A missing piece of paper does not make them any less American.”
+
+Joe Gruters, the R.N.C. chairman, said in a statement that the organization was “proud to lead this effort” and to “keep fighting nationwide to defend election integrity and ensure only eligible citizens cast a ballot.”
+
+Ann E. Marimow, Adam Liptak, Adam Sella, Reis Thebault and Nick Corasaniti contributed reporting.

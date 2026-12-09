@@ -1,0 +1,48 @@
+================================================================================
+real-estate-home-buying.html
+Source: PreloadedData  Paragraphs: 13  Words: 766/829
+================================================================================
+
+SUMMARY
+
+Compass, the nation’s largest real estate broker, has teamed up with Midwest Real Estate Data, a real estate listing company, to create a private home listings network. Compass argues that sellers should be able to market their homes however they want to and that getting information on its private listings isn’t too hard, while the conventional listing system unfairly limits its agents. From here, the use of private real estate listings might become more common.
+
+ARTICLE
+
+Want to Buy a House? Good Luck With the Private Listings.
+Everyone should have a fair shot at finding the right home.
+By David Paterson
+Published 2026-12-07 20:00 UTC
+https://www.nytimes.com/2026/12/07/opinion/real-estate-home-buying.html
+
+Finding a place to live in America is hard enough. Buyers and renters should not also have to wonder whether their dream home is listed on an exclusive real-estate network they don’t see.
+
+Compass, the nation’s largest real estate broker, has teamed up with Midwest Real Estate Data, a real estate listing company, to create a private home listings network. As the word “private” suggests, the general public can access the list only through Compass. Members of Congress are investigating Compass’s business practices — but they can’t leave it at that. Federal and state regulators should end an opaque, two-tiered system that is making America’s housing market even more dysfunctional.
+
+Both sellers and buyers use brokerages such as Compass, because the real estate agents who help sellers bring their homes to market and help buyers find a place to live generally work through these firms. Traditionally, when a brokerage markets a home, it sends information about the property to a listing database that shares it with competing real estate professionals and distributes it to the websites where ordinary Americans often search for properties, such as Redfin and Zillow.
+
+Compass’s private listing network is separate from this public process. Only buyers working with Compass agents, or people Compass otherwise permits to access the listings, can see the homes marketed through this exclusive network. According to Compass’s own findings, buyers who view its private listings are 72 percent more likely to use the company to represent them in their home purchases. That creates an obvious financial incentive for Compass to maximize the number of properties it lists on its private network, giving it a greater opportunity to represent both buyer and seller in a transaction — and collect commissions from both sides.
+
+Private listings affect renters as well as buyers. In New York City, Compass is offering financial incentives to real estate agents who remove their active and in-contract listings from StreetEasy, a database that city residents use to see which homes are available to buy and rent.
+
+Compass argues that sellers should be able to market their homes however they want to and that getting information on its private listings isn’t too hard, while the conventional listing system unfairly limits its agents. It’s also true that many homes listed privately end up being marketed publicly before they ultimately sell.
+
+But the biggest beneficiary of Compass’s private network is still almost certainly Compass. More private listings threaten to make an already expensive and inefficient housing market even worse. When fewer buyers see a property, sellers might receive fewer competing offers and ultimately lower prices. Buyers, meanwhile, may miss out on homes that better suit their needs or budgets.
+
+From here, the use of private real estate listings might become more common. As the nation’s largest broker, Compass affects what the rest of the industry does. Smaller competitors typically watch their biggest competitors closely, so Compass’s practices could soon become more common across the industry. Even if they don’t, as Compass grows, so does the risk of an increasingly larger percentage of the nation’s housing supply being listed on its private network.
+
+Yes, Compass and the buyers it represents should have some flexibility in how they market homes. But that does not permit the company to engage in anticompetitive practices.
+
+Other companies are already fighting Compass in the courts. A coalition of six listing services recently sued Compass after the company allegedly threatened legal action against them. At issue are laws such as the Sherman Anti-Trust Act and state antimonopoly laws.
+
+Members of Congress such as Senator Elizabeth Warren, a Democrat from Massachusetts, and Representative Scott Fitzgerald, a Republican from Wisconsin, are investigating Compass. Letitia James, New York’s attorney general, is investigating the company over market share concerns following its acquisition of Anywhere Real Estate. More state attorneys general should get involved, as should the Justice Department and the Federal Trade Commission.
+
+Government officials might be able to act under existing antitrust laws. Lawmakers at the state and federal levels could also prohibit exclusionary agreements between dominant brokerages and listing services that unfairly restrict competitors’ access to housing information. The goal shouldn’t be to dictate where homeowners and brokers advertise properties but to prevent powerful industry players from manipulating the market at consumers’ expense.
+
+Thwarting maneuvers like Compass’s is not a long-term fix for the nation’s housing crisis. The country needs to build more residences to meet demand. But families whose leases are about to expire need somewhere to live now. They deserve a reasonable chance to find homes in the marketplace, even while the country works on its housing shortage.
+
+David Paterson was the 55th governor of New York.
+
+The Times is committed to publishing a diversity of letters to the editor. We’d like to hear what you think about this or any of our articles. Here are some tips. And here’s our email: letters@nytimes.com.
+
+Follow the New York Times Opinion section on Facebook, Instagram, TikTok, Bluesky, WhatsApp and Threads.

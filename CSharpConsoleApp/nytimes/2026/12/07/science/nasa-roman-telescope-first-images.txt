@@ -1,0 +1,80 @@
+================================================================================
+nasa-roman-telescope-first-images.html
+Source: PreloadedData  Paragraphs: 29  Words: 1272/1272
+================================================================================
+
+SUMMARY
+
+The first images from the NASA Nancy Grace Roman Space Telescope were released Monday during the American Geophysical Union’s annual meeting in San Francisco. Similar to the Hubble Space Telescope, Roman creates visuals in visible and near-infrared wavelengths of light. The images also provide scientists with a preview of the fire hose of new data that Roman will generate in its quest to shed light on dark energy and the structure of our expanding universe.
+
+ARTICLE
+
+NASA’s Roman Telescope Delivers Its Jaw-Dropping First Images
+Colorful cosmic clouds, bright stars and distant galaxies are just a few of the telescope’s initial sights.
+By K. R. Callaway
+Published 2026-12-07 21:10 UTC
+https://www.nytimes.com/2026/12/07/science/nasa-roman-telescope-first-images.html
+
+Nearly a million miles away, humanity’s newest eye on the cosmos is finally open.
+
+The first images from the NASA Nancy Grace Roman Space Telescope were released Monday during the American Geophysical Union’s annual meeting in San Francisco. The pictures are the culmination of more than 15 years of planning and construction, as well as the telescope’s nearly 100-day journey from launchpad to orbit — but they’re also only the beginning of astronomy’s newest sky survey.
+
+Similar to the Hubble Space Telescope, Roman creates visuals in visible and near-infrared wavelengths of light. That means the pictures might seem familiar to some viewers: an impossibly black sky blanketed with starry points of light. However, Roman’s images are about one hundred times larger and are taken up to a thousand times faster than Hubble’s, providing panoramic views of the cosmos.
+
+Panning through the images reveals a wide view of the dazzling and distant galaxies, supernovas, stars and planets that fill the universe. Zooming in, viewers can travel farther back into cosmic time, passing sublime structures along the way: the Carina Nebula’s cosmic cliffs, the starry center of the Large Magellanic Cloud, the colorful Orion Nebula and even the center of our own Milky Way galaxy.
+
+“The images are essentially everything that I had hoped they would be,” said Dominic Benford, the Roman program scientist at NASA. “Seeing some of these vast swaths of space in high resolution, like never before, has an almost visceral and emotional appeal to me.”
+
+The images also provide scientists with a preview of the fire hose of new data that Roman will generate in its quest to shed light on dark energy and the structure of our expanding universe.
+
+Runaway Universe
+
+Based on observations in the 1920s, Edwin Hubble, an astronomer at the Mount Wilson Observatory in Southern California, championed the idea that the universe was expanding.
+
+Previous astronomers had noted that when celestial objects are moving away from us, their light appears redder than usual. In a 1929 paper, Dr. Hubble identified a gradient of red galaxies, with the largest shift in color belonging to those objects that are farthest away. This was some of the first firm evidence that the entire universe had been expanding since the Big Bang.
+
+The Hubble Space Telescope was launched decades later, in 1990. Its first pictures provided scientists with sharper views of distant objects, allowing them to more precisely calculate the rate at which the universe was expanding.
+
+In 1998, astronomers made the startling announcement that the expansion was accelerating, driven by an unseen phenomenon that scientists have named dark energy. No one is sure what this force actually is and what its effects might mean for the fate of the universe. Researchers have been using Hubble data to look for clues.
+
+The Hubble telescope has already lasted two decades past its expected 15-year life span, and it continues to yield discoveries about distant galaxies, black holes, alien planets and the structure of the universe. However, it has a narrow field of view compared to newer and larger observatories like the James Webb Space Telescope — and now Roman.
+
+“It’s often like looking through a keyhole on a door,” Luigi Rolly Bedin, an astrophysicist at Astronomical Observatory of Padua, said of Hubble. “Roman swings the door wide open so you can finally see the whole picture at once.”
+
+‘It Just Worked’
+
+The new telescope is named for Nancy Grace Roman, who died in 2018 at the age of 93. A woman of many accolades, Dr. Roman was NASA’s first chief of astronomy, the first woman in a leadership position at the agency, the first program scientist for Hubble and a constant champion for space-based observatories.
+
+Her namesake observatory seems to have had a relatively easy time getting up and running compared to other space-based telescopes. Hubble was launched with a significant manufacturing defect in its main mirror — a flaw that was corrected during a spacewalk in 1993. James Webb faced over a decade of delays and a skyrocketing budget before ultimately launching in 2021.
+
+Roman reached its orbit at Lagrange Point 2 — a region of space that allows human-made objects to orbit the sun in sync with Earth without using much fuel — about 100 days after its launch on Aug. 30. Roman — already ahead of schedule — is now undergoing its final calibrations before science operations officially start in January.
+
+As the telescope started transmitting data back to Earth, scientists were surprised at just how clear its images were even before they started fine-tuning the instruments.
+
+“I think a banner moment was the day that we turned on the wide field instrument,” said Julie McEnery, senior project scientist for the Roman telescope. “There weren’t unpleasant surprises. It just worked, and that was really a thrill.”
+
+The unexpected clarity gave Roman scientists extra time to observe the sky, creating more data-rich images for the first look than would have otherwise been possible.
+
+One picture involved staring at the same spot of sky for 28 hours with a variety of different telescope filters to create what’s known as a deep field image. Another — of the Orion Nebula — was what Dr. McEnery called a “bonus,” taken soon after the telescope came online.
+
+“In that first light, Roman saw more of the universe than anything we’ve ever put into space before,” Jared Isaacman, the NASA administrator, said during the news conference.
+
+A Fire Hose of New Data
+
+By cataloging billions of galaxies and their distances, Roman will analyze how the structure of the universe has changed over time. Along the way, this catalog will help with many other forms of scientific exploration — from identifying exotic planets orbiting other stars to gazing back at the cosmic dawn.
+
+“Really, for just about any question in astronomy, there’s probably some way you can use Roman to help address that,” Dr. Benford, the program scientist, said.
+
+Some scientists already have projects planned around Roman’s first data releases. Dr. Bedin, for example, will use Roman’s data to study globular clusters — spherical clusters of bright stars that sometimes date back to when the universe was just a few million years old. He said that he was also excited for the public to see the universe “not just as isolated highlights but as a huge, connected tapestry.”
+
+Other scientists are looking forward to seeing how Roman’s data complement and validate discoveries from other instruments.
+
+“We have this suite of telescopes that really give us different perspectives on different astrophysical problems,” said Caitlin Casey, an astrophysicist at the University of California, Santa Barbara. “Only when you put them all together can you really see the whole picture.”
+
+Part of the excitement is around the sheer quantity of data. Roman is designed to send a whopping 1.4 terabytes back to Earth every single day — the data equivalent of about half a million smartphone photos.
+
+“If you wanted to set up an array of HD televisions to capture every pixel in that data set, you’d need 250 of them stitched together,” said Robert Hurt, an astronomer and visualization scientist at the Infrared Processing and Analysis Center at the California Institute of Technology.
+
+Several of the first images are so large that they are more easily viewed as videos or interactive experiences than static pictures. An image of the Milky Way’s heart, for example, contains more than 10 billion pixels and looks from afar like a field of bright pinpoints. Zooming in, however, unearths troves of individual stars, planets and dust clouds.
+
+“There’s so much more in this scene,” Dr. McEnery said of that image during the news conference. Soon, the telescope will yield many more scenes like it.
