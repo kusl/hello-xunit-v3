@@ -1,6 +1,6 @@
-kushal@fedora:~/src/kotlin/myslots$ cd /home/kushal/src/dotnet/HelloXUnit; git status; time bash export.sh; time dotnet list package; time dotnet list package --outdated; time dotnet run --project CSharpConsoleApp/CSharpConsoleApp.csproj > /home/kushal/src/dotnet/HelloXUnit/docs/llm/vendor/nytimes.txt
+kushal@fedora:~/src/dotnet/HelloXUnit$ cd /home/kushal/src/dotnet/HelloXUnit; git status; time bash export.sh; time dotnet list package; time dotnet list package --outdated; time dotnet run --project CSharpConsoleApp/CSharpConsoleApp.csproj > /home/kushal/src/dotnet/HelloXUnit/docs/llm/vendor/nytimes.txt
 On branch master
-Your branch is ahead of 'origin/master' by 1 commit.
+Your branch is ahead of 'origin/master' by 3 commits.
   (use "git push" to publish your local commits)
 
 nothing to commit, working tree clean
@@ -33,12 +33,12 @@ Export completed successfully!
 Output file: /home/kushal/src/dotnet/HelloXUnit/docs/llm/dump.txt
 Total source size: 0.17 MB across 19 files
 
-real	0m0.402s
-user	0m0.225s
-sys	0m0.224s
-Restore complete (1.1s)
+real	0m0.380s
+user	0m0.226s
+sys	0m0.213s
+Restore complete (1.5s)
 
-Build succeeded in 1.2s
+Build succeeded in 1.5s
 Project 'CSharpClassLibrary' has the following package references
    [net11.0]: No packages were found for this framework.
 Project 'CSharpConsoleApp' has the following package references
@@ -46,39 +46,39 @@ Project 'CSharpConsoleApp' has the following package references
 Project 'CSharpUnitTests' has the following package references
    [net11.0]: 
    Top-level Package                Requested   Resolved
-   > Microsoft.NET.Test.Sdk         18.12.0     18.12.0 
-   > xunit.runner.visualstudio      4.0.1       4.0.1   
-   > xunit.v3                       4.0.3       4.0.3   
+   > Microsoft.NET.Test.Sdk         18.13.0     18.13.0 
+   > xunit.runner.visualstudio      4.0.2       4.0.2   
+   > xunit.v3                       4.0.4       4.0.4   
 
 
-real	0m2.442s
-user	0m0.884s
-sys	0m0.330s
-Restore complete (0.2s)
+real	0m2.606s
+user	0m1.090s
+sys	0m0.289s
+Restore complete (0.1s)
 
-Build succeeded in 0.2s
+Build succeeded in 0.1s
 
 The following sources were used:
    https://api.nuget.org/v3/index.json
 
 The given project `CSharpClassLibrary` has no updates given the current sources.
 The given project `CSharpConsoleApp` has no updates given the current sources.
-Project `CSharpUnitTests` has the following updates to its packages
-   [net11.0]: 
-   Top-level Package                Requested   Resolved   Latest 
-   > Microsoft.NET.Test.Sdk         18.12.0     18.12.0    18.13.0
-   > xunit.runner.visualstudio      4.0.1       4.0.1      4.0.2  
-   > xunit.v3                       4.0.3       4.0.3      4.0.4  
+The given project `CSharpUnitTests` has no updates given the current sources.
 
+real	0m1.270s
+user	0m0.975s
+sys	0m0.275s
 
-real	0m1.719s
-user	0m1.073s
-sys	0m0.287s
-
-real	0m5.368s
-user	0m9.889s
-sys	0m1.214s
+real	0m3.918s
+user	0m11.512s
+sys	0m0.989s
 kushal@fedora:~/src/dotnet/HelloXUnit$ 
+
+
+
+
+
+
 
 
 

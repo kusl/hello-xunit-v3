@@ -1,8 +1,8 @@
 ===============================================================================
 PROJECT EXPORT
-Generated (UTC): 2026-12-09 00:17:59
+Generated (UTC): 2026-12-09 00:19:24
 Project Path:    /home/kushal/src/dotnet/HelloXUnit
-Git Commit:      0918137490807176b95480544d3159f9496275fd
+Git Commit:      4c879c0b55926e567ab06579e5530948e776d672
 Git Branch:      master
 Git Dirty:       no
 .NET SDK:        11.0.100
@@ -4788,8 +4788,8 @@ MODIFIED: 2026-11-16 23:51:13 (UTC)
 FILE:     Directory.Packages.props
 SIZE:     0.48 KB (487 bytes)
 LINES:    12
-SHA256:   2ab1bc04dd19083a03d87d9070dcf0f6818d69cdec76909b4850e2f92bf21373
-MODIFIED: 2026-11-16 23:49:00 (UTC)
+SHA256:   7e65c6b82b59ec089d53d72d1515e88c2f2d4b3b8a5f5699c9dc8243daccc91b
+MODIFIED: 2026-12-09 00:19:00 (UTC)
 ================================================================================
 
 <Project>
@@ -4799,9 +4799,9 @@ MODIFIED: 2026-11-16 23:49:00 (UTC)
     </PropertyGroup>
 
     <ItemGroup>
-        <PackageVersion Include="xunit.v3" Version="4.0.3" />
-        <PackageVersion Include="xunit.runner.visualstudio" Version="4.0.1" />
-        <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.12.0" />
+        <PackageVersion Include="xunit.v3" Version="4.0.4" />
+        <PackageVersion Include="xunit.runner.visualstudio" Version="4.0.2" />
+        <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.13.0" />
     </ItemGroup>
 </Project>
 
@@ -5201,9 +5201,9 @@ dotnet stryker "$@"
 
 
 ===============================================================================
-EXPORT COMPLETED (UTC): 2026-12-09 00:17:59
+EXPORT COMPLETED (UTC): 2026-12-09 00:19:24
 Total Files Exported:   19
 Total Source Size:      0.17 MB (176968 bytes)
 Output File:            /home/kushal/src/dotnet/HelloXUnit/docs/llm/dump.txt
 ===============================================================================
-DUMP SHA256 (of all lines above this one): dfcaa9ff228b612093bfc15f0a98039759643ecda2c86e8f91d2e98c1e3fd221
+DUMP SHA256 (of all lines above this one): f168cc23839828866860d1ea89674b82b742db6f5d07edfae3d93f1431e94106
