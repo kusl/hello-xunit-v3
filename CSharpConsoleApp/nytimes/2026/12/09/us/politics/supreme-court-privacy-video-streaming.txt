@@ -1,0 +1,50 @@
+================================================================================
+supreme-court-privacy-video-streaming.html
+Source: PreloadedData  Paragraphs: 17  Words: 702/702
+================================================================================
+
+SUMMARY
+
+In its first decision in an argued case this term, the Supreme Court on Wednesday unanimously ruled that a federal law enacted in 1988 to protect the privacy of people who rented movies from their local video stores may have a role to play in the streaming era. In agreeing that some of the language in the 1988 law was broad enough to forbid such activity, the decision could open the door to a flood of litigation claiming violations of privacy rights by companies that offer online videos. Justice Neil M. Gorsuch, writing for the court, said the old law is still relevant.
+
+ARTICLE
+
+VHS-Era Law May Protect Internet Privacy, Supreme Court Rules
+In a unanimous decision, the justices cleared a path for a newsletter subscriber’s suit against a website covering college sports.
+By Adam Liptak
+Published 2026-12-09 20:10 UTC
+https://www.nytimes.com/2026/12/09/us/politics/supreme-court-privacy-video-streaming.html
+
+In its first decision in an argued case this term, the Supreme Court on Wednesday unanimously ruled that a federal law enacted in 1988 to protect the privacy of people who rented movies from their local video stores may have a role to play in the streaming era.
+
+The justices ruled for a California man who objected to tracking software that served up targeted advertisements after he signed up for an online newsletter. In agreeing that some of the language in the 1988 law was broad enough to forbid such activity, the decision could open the door to a flood of litigation claiming violations of privacy rights by companies that offer online videos.
+
+Justice Neil M. Gorsuch, writing for the court, said the old law is still relevant.
+
+“Of course, almost no one uses physical video tapes anymore to watch videos,” he wrote. “But even if Congress originally enacted” the 1988 law “with them in mind, it has always defined a ‘videotape service provider’ as someone engaged in the business ‘of rental, sale or delivery of prerecorded videocassette tapes or similar audio visual materials.’”
+
+The law arose from the battle over President Ronald Reagan’s nomination of Judge Robert H. Bork to the Supreme Court in 1987. A reporter obtained a list of 146 movies the judge and his family had rented.
+
+“The reporter didn’t unearth anything salacious,” Justice Gorsuch wrote. “The judge, it seemed, favored Hitchcock and whodunits.”
+
+Judge Bork’s nomination was rejected by the Senate for reasons unrelated to his taste in cinema. But lawmakers were upset enough about the incident to enact legislation to prohibit video stores from disclosing the private information of customers.
+
+The case decided on Wednesday had nothing to do with videotapes.
+
+It started when Michael Salazar, a California resident, signed up for a free online newsletter from the media company Paramount Global through 247Sports.com, a website that provides news coverage of college athletics. Mr. Salazar provided his email address and received a daily newsletter with links to articles — some with videos — and photographs.
+
+Mr. Salazar sued Paramount, saying that the company had used tracking software installed on its website to give his personally identifiable information to Facebook, which he said had used that information to create targeted advertising.
+
+Paramount responded by pointing to several provisions of the 1988 law that it said barred the suit. Justice Gorsuch’s opinion considered only one of them, whether Mr. Salazar was a “consumer” for purposes of the law. In sending the case back to lower courts, Justice Gorsuch wrote that Paramount’s other arguments that Mr. Salazar’s claims should not prevail “may remain available.”
+
+Lawyers for Paramount argued that Mr. Salazar was not a consumer who could sue under the statute, noting that the 1988 law defined the term as “any renter, purchaser or subscriber of goods or services from a videotape service provider.” Free marketing emails and newsletters have nothing to do with the videotapes that had concerned Congress, they said in court filings.
+
+Lower courts were split over the meaning of the word “consumer.” Some found that it referred to anyone who bought, rented or subscribed to any of the defendant’s products. Others restricted it to users only of audiovisual content and said for that reason, people like Mr. Salazar could not sue.
+
+Justice Gorsuch said the broader reading was the better one.
+
+“Take a highway driver on a break who braves a meal of gas-station sushi,” he wrote. “He would naturally say he purchased his meal ‘from a gas station’ even though gas stations primarily sell gas, not sushi. And just as naturally, someone in 1988 would have described himself as a consumer of goods or services from Blockbuster, Walmart or Target whether he bought a video or something else entirely.”
+
+Should Paramount’s other arguments ultimately fail, it will face the possibility of penalties of $2,500 per violation. In urging the court to rule against Mr. Salazar, Paramount’s lawyers said those penalties could add up fast.
+
+“Under Salazar’s interpretation,” Paramount’s lawyers wrote, “any company that provides video content, even without any rental, purchase or subscription — which is to say virtually any company with a website — could face potentially ruinous class-action liability just for engaging in ‘commonplace computer activity.’”

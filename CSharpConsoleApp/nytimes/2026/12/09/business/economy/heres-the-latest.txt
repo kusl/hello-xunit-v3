@@ -1,0 +1,62 @@
+================================================================================
+heres-the-latest.html
+Source: PreloadedData  Paragraphs: 23  Words: 1179/1180
+================================================================================
+
+SUMMARY
+
+The Federal Reserve raised interest rates for the second time in three months on Wednesday, and officials signaled at least two more increases to come in 2027, as the central bank stepped up its efforts to quell worsening inflation. Fed officials overwhelmingly signaled that Wednesday’s move was far from the last increase in borrowing costs. On Thursday, the president said that Mr. Warsh had called him to laud the strength of the economy, which Mr. Trump suggested was a precursor to a rate rise from the Fed on Wednesday.
+
+ARTICLE
+
+Fed Raises Rates as Officials Signal More Increases Ahead
+The Federal Reserve on Wednesday made clear that it had more work to do to tame elevated inflation, despite President Trump’s calls for rate cuts.
+By Colby Smith
+Published 2026-12-09 16:58 UTC
+https://www.nytimes.com/2026/12/09/business/economy/heres-the-latest.html
+
+The Federal Reserve raised interest rates for the second time in three months on Wednesday, and officials signaled at least two more increases to come in 2027, as the central bank stepped up its efforts to quell worsening inflation.
+
+The decision, which lifted borrowing costs by a quarter of a percentage point to a range of 4 percent to 4.25 percent, was supported by all 12 members of the policy-setting committee.
+
+Fed officials overwhelmingly signaled that Wednesday’s move was far from the last increase in borrowing costs. According to new projections released alongside the rate decision, policymakers were almost evenly split between the need for two more quarter-point rate rises in 2027 and three such moves. That suggested a much more aggressive increase in borrowing costs than what officials estimated in September, the last time forecasts were released.
+
+The shift reflected the more downbeat assessment that many officials now harbor about the outlook for inflation. The central bank’s 2 percent target has been missed for nearly six years. Even with a more aggressive series of rate increases next year, policymakers do not believe inflation will return to that level until 2029.
+
+At a news conference on Wednesday, Kevin M Warsh, the Fed chairman, affirmed that the Fed was chiefly focused on stamping out price pressures that had spread to a wider range of goods and services.
+
+He described the Fed’s decision to raise rates as removing a “second dose of accommodation” that he said would help to achieve a “timely return” of inflation to the 2 percent target. The chairman did not get drawn into sharing his outlook about rates going forward, aside from emphasizing that his “standard for policy action” was one in which the Fed had to feel confident that underlying inflation was moving in the right direction “clearly and at sufficient speed.”
+
+Of the 18 officials who submitted interest rate projections, nine penciled in two increases for the year, while eight wrote down three. In either scenario, rates would top 4.5 percent. Only one official expected the Fed would cut rates in 2027.
+
+Mr. Warsh on Wednesday did not seem deterred by recent gyrations in financial markets, which have reduced access to credit for some households and businesses. He maintained that he did not believe that financial conditions were “tight" and said that he would not describe himself as “terribly focused on the equity markets per se.”
+
+Stocks and bonds initially fell when the Fed announced its rate decision but returned to where they were earlier in the morning by the time Mr. Warsh had finished answering reporters’ questions. By the end of the day, the S&P 500 index had recovered earlier, albeit modest, losses and closed slightly higher. The two-year Treasury yield, which is sensitive to changes in interest rate expectations, ended the day slightly lower at 4.79 percent.
+
+Rates have now risen half a percentage point under Mr. Warsh’s watch, an increase in borrowing costs that President Trump has long opposed. In the wake of Wednesday’s decision, Mr. Trump claimed in a social media post that the Fed was “doing everything possible to kill the potentially Greatest Economy in the History of America.” He also repeated his argument that a rate cut would help the government pay down its debt, which has soared under his administration.
+
+Mr. Trump, who handpicked Mr. Warsh for the job, aired similar grievances to members of the Board of Governors in an email sent Saturday evening, The New York Times reported on Tuesday.
+
+Mr. Warsh said on Wednesday that he did not get this email, but discussed the issue with his colleagues. “None of them took it as that consequential,” he said.
+
+Mr. Trump has been bracing for a rate increase for at least a week. On Thursday, the president said that Mr. Warsh had called him to laud the strength of the economy, which Mr. Trump suggested was a precursor to a rate rise from the Fed on Wednesday.
+
+Mr. Warsh, who on Wednesday described his relationship with the president as a “very good one,” was asked about his contact with the president. The chairman defended his discussions with Mr. Trump by saying that an independent Fed is not one that is “isolated.”
+
+The rationale for higher borrowing costs centers on a widely held view inside the Fed that inflation will not decelerate without the central bank taking steps to rein in economic activity to some extent.
+
+The catalyst has been a recent broadening out of price pressures, which Mr. Warsh acknowledged on Wednesday even as he made clear that he did not think inflation had worsened under his watch. When asked about what was keeping underlying inflation elevated, Mr. Warsh ascribed it to “a mix of shocks and past policy decisions — decisions that preceded my time in this post.”
+
+Over the past year, new sources of inflation have emerged just as old ones have begun to fade. Last year, Mr. Trump’s global trade war was the foremost concern. By early 2026, it was supplanted by the energy shock caused by the war in Iran. More recently, policymakers are grappling with soaring costs tied to an investment boom driven by technology companies seeking to expand their artificial intelligence capabilities.
+
+Rising costs have not held back economic growth, however. Instead, consumers have continued to spend and the labor market remains on steady footing. While hiring stalled in November, the unemployment rate dipped to 4 percent.
+
+As of the latest projections, most officials expect inflation to decelerate substantially over the course of next year, but ultimately stay stuck above the 2 percent target until 2029. Over that time, policymakers appear relatively upbeat about the outlook. They expect the unemployment rate to remain stable at around 4.2 percent while the economy grows more than 2 percent a year.
+
+Against this backdrop, most officials did not expect rate cuts until 2028, at which point they expect borrowing costs to fall back to the current range. Further cuts were penciled in for 2029.
+
+Notably, officials raised their estimate of where they expect rates to settle in the longer run, to 3.6 percent from 3.4 percent. That forecast serves as a proxy for where policymakers see the “neutral rate,” the level of borrowing costs that neither speeds up growth nor slows it down. Estimates of the longer-run rate have been edging up steadily higher in recent years and in 2023 stood at 2.5 percent.
+
+Mr. Warsh hinted that the quarterly projections were likely to change as a broader overhaul to how the Fed communicates. He said he would “dutifully report” on officials’ rate forecasts “until we’ve determined a different practice, something I anticipate in the new year.” Later asked about whether he would continue holding news conferences, he reiterated that he expected there to be changes in communications in 2027, but that it would not be done without advance notice.
+
+Mr. Warsh has assigned one of his five task forces to specifically look into the Fed’s communications. One of those task forces will attend the January policy meeting, he said, without specifying which one.

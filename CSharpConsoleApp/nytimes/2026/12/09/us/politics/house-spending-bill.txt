@@ -1,0 +1,66 @@
+================================================================================
+house-spending-bill.html
+Source: PreloadedData  Paragraphs: 24  Words: 984/988
+================================================================================
+
+SUMMARY
+
+The House on Wednesday overwhelmingly voted to approve a stopgap government spending bill to keep federal money flowing through March, moving to avert a shutdown ahead of a Friday deadline. They hoped to attach measures to the funding package that include the annual defense policy bill, the farm bill and a supplemental spending measure to help defray the costs of the war with Iran. The decision by Speaker Mike Johnson to move ahead with the bare-bones temporary funding bill indicated that prospects for passage of a sprawling legislative package appeared to be dwindling, bogged down by a litany of policy disputes.
+
+ARTICLE
+
+House Passes a Bill to Avert a Shutdown, but a Deal Is Elusive
+The House approved a measure to fund the government through March, but the Senate was still hoping to move a different one including a big year-end policy package.
+By Catie Edmondson
+Published 2026-12-09 18:43 UTC
+https://www.nytimes.com/2026/12/09/us/politics/house-spending-bill.html
+
+The House on Wednesday overwhelmingly voted to approve a stopgap government spending bill to keep federal money flowing through March, moving to avert a shutdown ahead of a Friday deadline.
+
+But after a failed procedural vote in the Senate on Wednesday, leaders there were still toiling to piece together the votes for a far more ambitious year-end package of legislation. They hoped to attach measures to the funding package that include the annual defense policy bill, the farm bill and a supplemental spending measure to help defray the costs of the war with Iran.
+
+The House vote was 344 to 74 to extend funding for most government agencies at current levels through March 19. The legislation would also provide new funding levels for some of the most noncontroversial government programs, including for military construction projects, veterans affairs programs and the legislative branch.
+
+The decision by Speaker Mike Johnson to move ahead with the bare-bones temporary funding bill indicated that prospects for passage of a sprawling legislative package appeared to be dwindling, bogged down by a litany of policy disputes.
+
+“I’d like to trust the other chamber. I’ve learned it’s not always the best operating procedure over here,” Mr. Johnson told reporters on Tuesday. “I’ve got to do my job and lead in the House, and we are not going to be held responsible for the government shutting down.”
+
+Across the Capitol, Senator John Thune, Republican of South Dakota and the majority leader, said he was still holding out hope that lawmakers could reach a deal that would link together the spending bill, the farm bill and the defense measures, including new export controls on high-tech chips that have drawn bipartisan backing amid the Nvidia scandal.
+
+Without a final agreement on the contents of that package, the Senate on Wednesday night failed to move forward on a procedural vote that would have allowed the Senate to take it up.
+
+The vote was 50 to 45, short of the 60-vote threshold. “We weren’t part of writing this,” Senator Patty Murray of Washington, the top Democrat on the Appropriations Committee, told The Washington Times. “We don’t know what’s in it. It’s just a shell vote. It’s buying a pig in a poke.”
+
+The divergent approaches seemed to promise a chaotic stretch on Capitol Hill ahead of Friday’s midnight spending deadline.
+
+But even as a seemingly endless litany of disagreements appeared to imperil the quick passage of the farm bill and the annual defense policy bill, lawmakers in both parties and chambers said they were determined to avoid another government shutdown.
+
+Democrats were eager to begin a new Congress with large majorities in both chambers having cleared the legislative decks, and Republicans seemed anxious to cut their losses after bruising midterm elections.
+
+Fifty Democrats and 24 Republicans in the House opposed the legislation.
+
+Representative Rosa DeLauro of Connecticut, the top Democrat on the Appropriations Committee, strongly endorsed the stopgap spending bill, saying it showed that her party had successfully resisted efforts by the White House and congressional Republicans to provide the Pentagon with more than $200 billion in new funding.
+
+In the weeks leading up to the government funding deadline, Democrats had internally weighed how to best use their leverage in a shutdown fight to press President Trump to end the war with Iran. A small group of Democratic senators has pushed to add language to a stopgap government spending bill that would bar the Pentagon from spending money on offensive military operations against Iran unless Congress authorized them.
+
+The White House appeared to be open to accepting some of those restrictions, according to lawmakers and aides involved, but was pressing for Democrats in exchange to provide billions in fresh funding for the Pentagon, including for replenishing depleted munitions stockpiles.
+
+“Shutting down the government does not stop the war,” Ms. DeLauro said in her statement. “Military operations continue during a lapse in funding. The best way to achieve the outcome we all want — ending funding for this illegal war of choice — is to do it when we have the majority.”
+
+The stopgap legislation also includes a measure that would prohibit the Trump administration from advancing a proposal that stood to enable the administration to steer significant funding to causes and organizations aligned with Mr. Trump, and to cancel grants if recipients did not conform to his political views.
+
+Lawmakers were still holding out hope that the annual defense policy bill and the farm bill could each pass on their own.
+
+But in a sign of the headwinds they were facing, on Tuesday night, House and Senate leaders each released dueling versions of the defense legislation. Democrats were all but certain to reject the top line of $1.15 trillion it would authorize for the Pentagon, particularly without any agreement on restrictions on the war against Iran.
+
+A thicket of Republican divisions also threatened to sink the farm bill, including whether it should be attached to the spending legislation or considered separately, a provision that would allow the year-round use of ethanol-blended gasoline and another measure that would delay pesticide safety reviews.
+
+Lawmakers last passed a comprehensive farm bill — a sweeping and recurring legislative package that sets policy and funding for American farming, food assistance and conservation — in 2018 with overwhelmingly bipartisan support.
+
+Some conservatives were also fuming over a concession their leaders made to Democrats that would delay the implementation of a new requirement, passed by Republicans in their sprawling tax bill, that states pay a higher share of the food benefits costs if they made excessive errors in awarding such benefits.
+
+All of those outstanding disagreements, Mr. Johnson said, made it clear that lawmakers needed to advance the House’s stopgap spending bill.
+
+“We think that’s the simplest, nonpartisan way to ensure that you take the bullet out of the gun, so to speak,” Mr. Johnson said. “That there is not a threat to shut down the American people.”
+
+Olivia Diaz and Robert Jimison contributed reporting.

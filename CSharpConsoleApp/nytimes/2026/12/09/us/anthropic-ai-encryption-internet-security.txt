@@ -1,0 +1,66 @@
+================================================================================
+anthropic-ai-encryption-internet-security.html
+Source: PreloadedData  Paragraphs: 24  Words: 1245/1250
+================================================================================
+
+SUMMARY
+
+Addressing top internet companies and government agencies at its headquarters and over video call last Wednesday, the researchers delivered startling news: They had found weaknesses in a form of encryption that keeps data private, raising the possibility that A.I. could soon break a standard that had long been assumed to be virtually impenetrable. The labs warned that a well-resourced foreign adversary, particularly China, was likely close behind and urged companies like Google and Amazon to upgrade their encryption systems. During the meeting at Anthropic, government representatives encouraged the companies in attendance to publicly endorse an industrywide push to upgrade encryption, and they began drafting a response.
+
+ARTICLE
+
+How an Encryption Breakthrough by A.I. Ignited a Race to Protect the Internet
+Anthropic hosted a small group of technologists at its headquarters last week to share an alarming discovery that has upended digital security.
+By Dustin Volz and Kate Conger
+Published 2026-12-09 18:25 UTC
+https://www.nytimes.com/2026/12/09/us/anthropic-ai-encryption-internet-security.html
+
+The mood was unusually anxious among a group of Anthropic’s researchers responsible for examining the risks of artificial intelligence. Addressing top internet companies and government agencies at its headquarters and over video call last Wednesday, the researchers delivered startling news: They had found weaknesses in a form of encryption that keeps data private, raising the possibility that A.I. could soon break a standard that had long been assumed to be virtually impenetrable.
+
+Anthropic’s researchers estimated it would cost hundreds of millions to billions of dollars to crack the standard, elliptic curve cryptography, which underpins some banking transactions and some communications platforms. But they acknowledged that it was a possibility, according to five people with knowledge of the meeting who spoke on the condition of anonymity to describe sensitive findings.
+
+Researchers at OpenAI, who also attended the meeting, said they had discovered similar weaknesses. The labs warned that a well-resourced foreign adversary, particularly China, was likely close behind and urged companies like Google and Amazon to upgrade their encryption systems.
+
+Anthropic and OpenAI’s disclosures, shared with a group of only a few dozen people, quickly ignited a sprint across technology companies and government agencies to bolster their foundational security systems. It also inflamed the United States’ fierce race against China to develop an edge in artificial intelligence and renewed a decades-old debate about whether intelligence agencies — particularly the National Security Agency — should exert control over the development of encryption.
+
+“A.I. is supercharging code-breaking,” said Anne Neuberger, the former director of cybersecurity at the N.S.A. who now leads global affairs at Andreessen Horowitz, a Silicon Valley firm. “We have the next generation of encryption; what we need is the will to move to it now.”
+
+The alarm bells began ringing in October, when an unreleased A.I. model developed by Anthropic devised a way to attack elliptic curve cryptography, or E.C.C., a standard that relies on math involving curves over a finite field. The model discovered the attack method without much prodding, people familiar with the finding said. The researchers immediately halted their work, but believed an attack could potentially be refined.
+
+Soon after, OpenAI produced similar results, and both labs alerted the government to their discovery. In a reflection of its escalating concern, the N.S.A. asked the two labs to ensure that any further work be tightly restricted to a small, dedicated team that coordinates closely with the spy agency.
+
+The labs agreed, eliciting criticism from some security experts. The new parameters, some people with knowledge of the interactions say, amount to a weekslong delay that could allow China to catch up. (The N.S.A. rejected that characterization in a statement on Tuesday, saying it was focused on keeping A.I. models and research safe from foreign intelligence services.)
+
+By Thanksgiving, rumors of a threat to encryption began to spread throughout the tech industry, reaching major companies that had been excluded from the discussion between the N.S.A. and the A.I. labs. Security experts from top tech firms arranged to attend the secretive meeting at Anthropic the next week, on Dec. 2.
+
+But before that could happen, Anthropic would make a disclosure that would only deepen the worry and add to the confusion, this one related to an entirely different form of encryption. Its A.I., Anthropic said, had found a potential weakness in a specialized form of encryption intended to protect against powerful quantum computers.
+
+Many breathed a sigh of relief. The breakthrough was theoretical, experts said, requiring a quantum computer so large it would contain more atoms than exist in the entire observable universe. The company had also shared its findings with the N.S.A. in advance, but the agency raised no concerns about the discovery being revealed publicly.
+
+Anthropic was excoriated by cybersecurity experts and others on social media for fueling an artificial panic. But the company was sitting on its far more significant discovery about elliptic curve cryptography it had agreed to not yet reveal. Then, on the morning of Dec. 2, the N.S.A. issued a warning — A.I. labs had disclosed findings that posed “a significant threat to cryptographic systems,” it said, urging companies to swiftly transition to newer technology, called post-quantum encryption.
+
+The missive caught many who had assembled for the meeting at Anthropic’s headquarters off guard. It was unusual for a spy agency often cheekily referred to as “No Such Agency,” for its intense secrecy, to publish an emphatic public alert, and it only exacerbated concern among attendees who nervously waited for the briefing to begin.
+
+Once it did, Anthropic’s researchers described their discovery in mostly vague terms, the people with knowledge of the meeting said. The A.I. company and the N.S.A. both wanted to be specific enough about the nature of the issue that the tech companies would be cajoled to quickly migrate to more secure encryption. But the N.S.A. also feared precise details might leak and tip off an adversary like China.
+
+Until recently, the risk to encryption was seen as largely theoretical — the ultrapowerful quantum computers that experts believe could break encryption algorithms have not yet been developed.
+
+But the discoveries powered by A.I. models suddenly posed a more urgent challenge. A Chinese intelligence agency or other capable adversary could, with enough time and computing power, unscramble data once thought to be secure.
+
+During the meeting at Anthropic, government representatives encouraged the companies in attendance to publicly endorse an industrywide push to upgrade encryption, and they began drafting a response. By that afternoon, Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI and Oracle had released a statement urging companies to transition to post-quantum encryption.
+
+“N.S.A. is collaborating with the labs to ensure we can collectively defend against that threat while simultaneously advancing research that improves national security,” an agency spokesman said in a statement Tuesday. “These companies are building the most consequential technology of this era; our collaboration ensures that the technology American companies are building stays secure and can be developed at full speed with confidence.”
+
+In recent days, the N.S.A. and other security agencies have been working across the Trump administration, including with the Treasury and Energy Departments, to deliver classified briefings to banks and critical infrastructure providers about the need to move to post-quantum encryption standards, people familiar with the matter said. It was not clear how much detail about the A.I. labs’ findings was being disclosed.
+
+On Tuesday, Anthropic said it would bar users of its Claude chatbot from trying to develop “novel or improved methods to break widely used cryptography.” The move could slow independent researchers or adversaries from using A.I. to find other ways to break encryption, the company said.
+
+It remains unclear when Anthropic and OpenAI will resume their full cryptology research. The delay has prompted some officials and experts to worry that critical infrastructure and other sensitive networks may not be sufficiently protected if cryptology research is overtly throttled by the Trump administration.
+
+“Security through obscurity never works,” said Senator Ron Wyden, an Oregon Democrat and leading lawmaker on cybersecurity issues. Mr. Wyden, who sits on the Senate Intelligence Committee, said he welcomed coordination between A.I. companies and the government to “ensure responsible disclosure and remediation of cryptographic flaws.”
+
+But Mr. Wyden said he objected to efforts by the N.S.A. to overtly control the research process, especially if it slowed down future work.
+
+“Since our adversaries only trail American A.I. labs by a matter of months, willfully blinding ourselves will not prevent China from discovering encryption flaws and weaponizing them against us,” Mr. Wyden said.
+
+Sheera Frenkel contributed reporting.

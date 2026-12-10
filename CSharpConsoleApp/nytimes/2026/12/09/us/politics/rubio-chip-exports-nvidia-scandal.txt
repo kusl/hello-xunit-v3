@@ -1,0 +1,58 @@
+================================================================================
+rubio-chip-exports-nvidia-scandal.html
+Source: PreloadedData  Paragraphs: 21  Words: 804/804
+================================================================================
+
+SUMMARY
+
+Secretary of State Marco Rubio said on Wednesday that U.S. agencies in the Trump administration had competing visions over how to limit exports of valuable semiconductor chips and over the Nvidia scandal. Mr. Rubio said at his annual year-end news conference at the State Department, which lasted more than two and a half hours, that the agency he ran and the White House National Security Council had made their views known during internal discussions of chip exports, but that the Commerce Department might have had different priorities. “I think we should all care about our national security, but the Commerce Department is interested about its implication on American commerce.
+
+ARTICLE
+
+Rubio Says U.S. Agencies Have Differences Over Chip Exports and Spy Scandal
+Secretary of State Marco Rubio said the State Department and the National Security Council had different priorities than the Commerce Department, which promotes business.
+By Edward Wong
+Published 2026-12-09 23:37 UTC
+https://www.nytimes.com/2026/12/09/us/politics/rubio-chip-exports-nvidia-scandal.html
+
+Secretary of State Marco Rubio said on Wednesday that U.S. agencies in the Trump administration had competing visions over how to limit exports of valuable semiconductor chips and over the Nvidia scandal.
+
+Administration officials debated what to do about the fact that the chief executive of Nvidia, Jensen Huang, had been in a relationship with a Chinese businesswoman suspected of being in touch with China’s main spy agency.
+
+Mr. Rubio said at his annual year-end news conference at the State Department, which lasted more than two and a half hours, that the agency he ran and the White House National Security Council had made their views known during internal discussions of chip exports, but that the Commerce Department might have had different priorities.
+
+“It is my job as the national security adviser to make sure that all of the principals involved in this process are aware of our views from a national security standpoint,” he said when asked about the Nvidia scandal. Mr. Rubio is also President Trump’s national security adviser and manages the National Security Council.
+
+“There are other agencies in our government that have a different perspective,” he said. “I think we should all care about our national security, but the Commerce Department is interested about its implication on American commerce. The Treasury has its own equity. The Department of War has theirs.”
+
+He added that he was “100 percent confident” that the National Security Council and the State Department had fulfilled their obligations “in informing our system accurately about both the opportunities and the dangers involved in any commercial relations, both in respect to chips but also in respect to any other topic.”
+
+Mr. Rubio did not give more details of the different views among agencies.
+
+When a reporter later asked Mr. Rubio why the Trump administration had taken a lax approach to export controls by scrapping or relaxing important regulations, Mr. Rubio said that the Commerce Department, led by Howard Lutnick, a businessman friend of Mr. Trump, had final say over the regulations after interagency discussions in the drafting process.
+
+“Ultimately, the decision on what the final rule looked like belongs to Commerce,” he said. “Under the law, they make that decision, but they took input from different agencies, and the State Department participated and made our views very clear.”
+
+The Commerce Department did not reply to a request for comment for this article.
+
+In talking about input from his end, Mr. Rubio might have been alluding to a highly classified memo whose drafting he oversaw this spring and that highlighted the relationship between Mr. Huang and the Chinese executive, Alice Huang. The Singapore-based company at which Ms. Huang worked, Megaspeed, was buying chips from Nvidia.
+
+The New York Times first reported on the memo, which was based on electronic surveillance of Ms. Huang by U.S. spy agencies, though Mr. Rubio has never publicly acknowledged its existence or his role in its creation.
+
+At the time, U.S. officials were investigating Megaspeed for illegally smuggling advanced chips into China. On Tuesday, the Justice Department indicted a Chinese executive working for Megaspeed, Shuwei Shao, on charges of illegally diverting chips to China.
+
+“We’re going to know a lot more about it two months from now, three months from now, four weeks from now, than we do today,” Mr. Rubio said.
+
+Mr. Trump lobbied Nvidia to reinstate Mr. Huang as its chief executive after he resigned last month. When asked whether Mr. Huang’s return to the company posed any national security risk, Mr. Rubio demurred.
+
+“My job as national security adviser and secretary of state is not to tell a board who they need to hire or not hire,” he said.
+
+A larger question looming over U.S.-China relations is whether the two superpowers, which are both rapidly developing artificial intelligence, can engage in a meaningful dialogue about safety issues related to the technology, including A.I. becoming autonomous.
+
+The two governments do not trust each other on matters of technology and military advancement, and they have different priorities on A.I. safety, with the Chinese Communist Party being most concerned about how the technology could undermine its rule, analysts say. For his part, Mr. Trump has called threats related to A.I. a “hoax.”
+
+When asked whether the United States and China can have fruitful conversations on the subject, Mr. Rubio said it was possible.
+
+“I think obviously there’s some disagreements with them in terms of what we want to see,” he said. “I think we share some common concerns, and perhaps those are areas to work on. But I think we have some different concerns, too.”
+
+He added that many countries were concerned about A.I., and that he expected a range of leaders to raise the issue at the Group of 20 summit that Mr. Trump is hosting next week in Miami and Doral, Fla.

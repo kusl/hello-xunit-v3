@@ -1,0 +1,74 @@
+================================================================================
+fisa-section-702-surveillance-law.html
+Source: PreloadedData  Paragraphs: 24  Words: 1105/1105
+================================================================================
+
+SUMMARY
+
+The Trump administration is pressing Congress this week to revive a disputed warrantless surveillance law, warning that delay sharply raises the risk of a lapse to the wiretapping program in March. Both parties have national security hawks and centrists who want to extend the law without major changes, and civil-liberties-minded lawmakers who want significant new privacy protections. Republican leaders this week unveiled legislation extending the law — Section 702 of the Foreign Intelligence Surveillance Act, or FISA — through 2029 without major changes.
+
+ARTICLE
+
+Officials Say Wiretap Law Must Be Revived Now. Its Text Allows More Time.
+Republican leaders are pushing to extend the law, known as Section 702 of FISA, through 2029 without major changes in the lame-duck session.
+By Charlie Savage
+Published 2026-12-10 00:03 UTC
+https://www.nytimes.com/2026/12/09/us/fisa-section-702-surveillance-law.html
+
+The Trump administration is pressing Congress this week to revive a disputed warrantless surveillance law, warning that delay sharply raises the risk of a lapse to the wiretapping program in March. But legal experts say a little-noticed provision leaves more time.
+
+Democrats take control of Congress in January. Both parties have national security hawks and centrists who want to extend the law without major changes, and civil-liberties-minded lawmakers who want significant new privacy protections.
+
+Republican leaders this week unveiled legislation extending the law — Section 702 of the Foreign Intelligence Surveillance Act, or FISA — through 2029 without major changes.
+
+What is Section 702?
+
+It legalized a form of the once-secret warrantless wiretapping program the Bush administration created after the Sept. 11, 2001, attacks. The government uses it to gather intelligence on foreign governments, terrorists and networks spreading weapons of mass destruction.
+
+Under the law, the Foreign Intelligence Surveillance Court approves annual certifications setting the program’s rules. While in effect, they allow the executive branch to collect, from American companies like Google and AT&T and without a warrant, the messages of targeted foreigners abroad — even when they are talking to Americans.
+
+Jay Clayton, the director of national intelligence, told reporters on Tuesday that the program contributed to 60 percent of articles in President Trump’s daily briefing and was especially vital amid the Iran war, with Tehran’s proxies posing a heightened threat of assassinating American leaders.
+
+Advocates of civil liberties in both parties want to require a warrant before the government can access private information about Americans in the program’s repository of intercepted messages. Security agencies and their allies in both parties say that would cripple the program.
+
+Where do things stand?
+
+The program can continue until mid-March, when the current certifications expire. But because the statute lapsed in June, the government cannot seek new ones and the court cannot extend the old ones.
+
+The House passed an extension bill this year, but the Senate did not act in the middle of controversy over Mr. Trump’s selection of Bill Pulte, an outspokenly partisan housing official with scant national security experience, as acting intelligence director. Mr. Trump has since appointed Mr. Clayton, who gained Senate confirmation, to the role.
+
+Why is the administration pushing to renew the law now?
+
+Court review of proposed certifications takes time. Typically, the court looks at a draft and provides initial feedback. A “friend of the court” with a security clearance critiques the drafts from a civil-liberties perspective, and there may be a hearing and revisions. Companies then need to enact any changes.
+
+Normally, Mr. Clayton has said, the government would file by Dec. 9 to leave enough time for that process before the current certifications expire in mid-March. At the Treasury Department on Tuesday, he warned: “If it is not reauthorized by Congress before the end of the year — this week — the chances of 702 going dark are serious. It’s not hypothetical.”
+
+Later, he told reporters: “What I’m saying is, in order to respect both the statute and the past practice of the court, which is essential to protecting civil liberties, we need to be filing certifications this week. Anything else puts past practice and statutory requirements at risk.”
+
+Is that true?
+
+Former national security officials agree that court approval typically takes several months, and the process cannot begin until Congress revives the statute. But a provision in Section 702 undercuts the claim that after this week there would not be enough time.
+
+The provision says that if the government seeks new certifications at least 30 days before the existing ones expire “to the extent practicable,” and meets other requirements, the old ones “shall remain in effect, notwithstanding the expiration” date, until the court rules on the replacements.
+
+Under that provision, the real deadline for the government to file in a way that the statute says would keep the program running is mid-February — or perhaps even later than that if 30 days out is not practicable, like if Congress were to revive the law closer to the mid-March expiration.
+
+“This is yet another attempt to manufacture a false sense of urgency in order to push through a renewal without any meaningful reforms,” said Elizabeth Goitein, senior director of the liberty and national security program of the Brennan Center for Justice at New York University School of Law. “The administration’s math doesn’t match up with what the law actually says.”
+
+Two senior intelligence officials, whom the administration made available to answer questions on the condition of anonymity, acknowledged the provision’s text but maintained that there was significant legal uncertainty about how the courts and providers would react. In the past, they noted, when problems delayed new certifications, the court has issued orders extending the old ones rather than relying on the automatic provision.
+
+Glenn S. Gerstell, who was general counsel at the National Security Agency spanning the Obama and first Trump administrations, said, “I think the certifications now in effect would continue if a renewal authorization has been submitted, until the court acts on that renewal.” Still, he emphasized, Mr. Clayton had a point because if Congress does not revive Section 702, the government will have no power to file a renewal application.
+
+What is Congress weighing now?
+
+Senate leaders this week unveiled a version of the National Defense Authorization Act that would, among other things, extend Section 702 through the end of 2029 with some changes but no strong new warrant requirement. House leaders announced a similar measure as a stand-alone bill, but are hoping to use a procedural maneuver to bundle it together with the defense act after each gets a separate vote.
+
+Some reform-minded lawmakers want to wait until next year, after Democrats take over Congress, to determine how to revive and revise Section 702.
+
+“My colleagues should reject this bill,” Representative Jamie Raskin, the Maryland Democrat who will lead the Judiciary Committee next month, said on Wednesday. He added, “Real reform and real legislative analysis are just a few weeks away.”
+
+Mr. Raskin has been negotiating with Representative Jim Himes, the Connecticut Democrat who will lead the House Intelligence Committee, on a compromise package that they hope privacy advocates and security hawks could accept.
+
+But Mr. Himes said that he backed passing an extension now if possible. While he expressed confidence that he and Mr. Raskin could together get something through the House in January, he said he was concerned about what other players — the Senate and Mr. Trump — might do.
+
+“We are deep in uncharted waters and on the cusp of losing our nation’s most important foreign intelligence tool,” he said. “That would be catastrophic for our national security.”

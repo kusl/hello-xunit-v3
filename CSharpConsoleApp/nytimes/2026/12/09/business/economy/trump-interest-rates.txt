@@ -1,0 +1,25 @@
+================================================================================
+trump-interest-rates.html
+Source: PreloadedData  Paragraphs: 2  Words: 665/665
+================================================================================
+
+SUMMARY
+
+In a letter to Federal Reserve governors on Saturday, later posted to social media, President Trump argued that high interest rates were stifling growth and threatening a fiscal “disaster.” To understand why, it helps to know a bit about the forces that influence interest rates, and the economic trends that underlie them.
+
+ARTICLE
+
+Trump Wants Lower Interest Rates. Here’s What’s Driving Them Higher.
+Few economists agreed with President Trump’s argument that high interest rates were stifling growth and threatening a fiscal “disaster.”
+By Ben Casselman
+Published 2026-12-09 18:56 UTC
+https://www.nytimes.com/2026/12/09/business/economy/trump-interest-rates.html
+
+In a letter to Federal Reserve governors on Saturday, later posted to social media, President Trump argued that high interest rates were stifling growth and threatening a fiscal “disaster.”
+
+Few economists agree. To understand why, it helps to know a bit about the forces that influence interest rates, and the economic trends that underlie them.
+
+- How are interest rates set? The Fed on Wednesday raised its benchmark interest rate by a quarter percentage point, to just over 4 percent. But the Fed only directly controls short-term interest rates, specifically the rate that banks charge one another when lending overnight. That rate affects the cost of short-term borrowing, like running a balance on your credit card. But what matters most for the economy as a whole are longer-term rates, particularly the yield on the 10-year Treasury note, which underpins mortgage rates, business loans and other categories of credit. The Fed’s decisions influence bond yields, but they are ultimately set by market forces, as investors bid for government debt at auction and trade existing bonds on the secondary market.
+- Why are rates rising? It’s complicated. Long-term rates are rising largely because investors expect short-term rates to be higher in the future — you wouldn’t lend someone money for 10 years at 2 percent per year if you knew you could make a series of one-year loans that would pay you 3 percent each year. In that sense, Mr. Trump isn’t wrong to blame the Fed, which sets short-term rates, for higher long-term borrowing costs. But policymakers aren’t raising interest rates in isolation. They are raising them because inflation has been stubbornly high for years, and investors increasingly think the Fed will have to hold rates higher in order to keep inflation under control. Higher rates aren’t just about inflation. They are also about expectations for faster growth, increased borrowing by A.I. companies and concerns about the long-run fiscal sustainability of the federal government. (More about that in a moment.)
+- Why does faster growth lead to higher interest rates? In his letter to Fed governors, Mr. Trump repeated his longstanding complaint that policymakers tend to raise rates when economic growth picks up. There are two main reasons that often happens. The first is that faster growth can lead to faster inflation, particularly at times when there isn’t much excess capacity — idle factories, empty warehouse space, jobless workers — to meet increases in demand. If demand seems to be outstripping supply, policymakers typically raise interest rates to try to cool things down. Second, when the economy is growing quickly, investors have lots of places they can put their money and expect a good return. That means they can demand a higher return for parking their money in a safe but relatively sleepy asset like U.S. government debt.
+- Are higher rates making the debt worse? In his letter, Mr. Trump said that, “Every point of Interest costs 660 Billion Dollars” on the national debt. It isn’t clear where the president got that precise figure, but the basic idea is correct: Higher interest rates make servicing the debt more expensive. The federal government paid more than $1 trillion in interest in the 2026 fiscal year, roughly double what it spent in 2022. The main driver of increased interest costs, though, isn’t higher rates. It is the growth in the debt itself. The federal government has consistently run a large “primary budget deficit” in recent years, meaning it spends more than it brings in in tax revenue even without factoring in interest payments. Economists and investors have become increasingly concerned about the persistent deficits, and the apparent lack of appetite among elected officials to rein them in. Ironically, Mr. Trump’s efforts to pressure the Fed into cutting interest rates may also be pushing borrowing costs higher. If political pressure leads the Fed to keep rates artificially low, that could result in faster inflation, eroding the value of investment returns. Investors worried about that possibility will demand higher returns to compensate them for that risk.

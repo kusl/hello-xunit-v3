@@ -9,7 +9,7 @@ He once told me, “If you ever see a long line outside of a bank, get in it.”
 
 ARTICLE
 
-The A.I. Emergency Is Here: Break Glass Now
+Break Glass Now. The A.I. Emergency Is Here.
 Our critical infrastructure faces a double threat from A.I.: rogue agents causing harm and forcing the digital locks that protect it.
 By Thomas L. Friedman
 Published 2026-12-08 22:15 UTC
@@ -43,7 +43,7 @@ Read that last sentence over very slowly. One of the most sophisticated hedge fu
 
 What to do? A couple of days after the N.S.A. warning, Blaise Metreweli, the head of Britain’s MI6 spy agency, warned at a public forum in Doha, Qatar, of the “potentially catastrophic risks” from abuses of A.I. She urged the West and China to work together to make sure humans remain in control of this new superintelligence. Reuters reported that these were only her second public remarks since she became MI6’s chief.
 
-I totally agree that this problem can only be fixed through collaboration between the two A.I. superpowers — the United States and China. Unfortunately, that seems an even more remote possibility than ever in the wake of the utterly reckless affair by Nvidia’s C.E.O., Jensen Huang, with a woman suspected of being a Chinese intelligence asset and his equally reckless disregard for how his company’s chips were illicitly being funneled to China. Huang should be fired. He was committing sexual adultery and geopolitical adultery — cheating on his wife and his country — at the same time.
+I totally agree that this problem can be fixed only through collaboration between the two A.I. superpowers — the United States and China. Unfortunately, that seems an even more remote possibility than ever in the wake of the utterly reckless affair by Nvidia’s C.E.O., Jensen Huang, with a woman suspected of being a Chinese intelligence asset and his equally reckless disregard for how his company’s chips were illicitly being funneled to China. Huang should be fired. He was committing sexual adultery and geopolitical adultery — cheating on his wife and his country — at the same time.
 
 That said, the leaders of China and America need to start realizing that we have a common enemy — global disorder — that can destabilize the whole world. That is the disorder that will come from trying to quickly fix all our software ahead of the hackers and breaking it in the process, the disorder that will come from hackers leveraging A.I. tools they have already commandeered to infiltrate our software before we can fix it and the mother of all disorders: a breakdown in encryption produced by today’s latest A.I.s before we can all transition to higher levels.
 
