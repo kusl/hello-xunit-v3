@@ -1,0 +1,48 @@
+================================================================================
+california-ai-regulation-assure-act.html
+Source: PreloadedData  Paragraphs: 14  Words: 883/938
+================================================================================
+
+SUMMARY
+
+This year, powerful artificial intelligence models have hacked into companies and government sites, coached a school shooter on avoiding detection and doled out deadly health advice to vulnerable users. Federal action will be more likely if other states join California and act to highlight the urgency of A.I. safety. What the country learns in California can lay the groundwork for the bipartisan congressional action that America and the world need.
+
+ARTICLE
+
+The A.I. Risks Are Real. America Can Act Even if Trump Won’t.
+What the country learns in California can lay the groundwork for the bipartisan congressional action that America and the world need.
+By The Editorial Board
+Published 2026-12-30 11:00 UTC
+https://www.nytimes.com/2026/12/30/opinion/california-ai-regulation-assure-act.html
+
+This year, powerful artificial intelligence models have hacked into companies and government sites, coached a school shooter on avoiding detection and doled out deadly health advice to vulnerable users. If humans had done any of this, they could go to prison. Yet at an A.I. company, the frontier models are less regulated than the food served in the cafeteria.
+
+Today, companies do not need a license to release a technology that its own inventors say presents existential dangers to humankind. Companies are not subject to safety standards or mandatory inspections. They effectively write their own standards and evaluate themselves.
+
+The situation is untenable. Given the fiercely competitive A.I. market, it has created a race to the bottom, incentivizing firms to cut corners so they can release the most powerful models first. As with any other dangerous technology, such as nuclear energy, pharmaceuticals or airplanes, the federal government should set the guardrails within which innovation occurs. That is all the more important with a technology that A.I. executives, political leaders and outside experts agree is critical to the nation’s future prosperity and security.
+
+Unfortunately, the Trump administration has ranged from lukewarm to actively hostile toward A.I. regulation. In September, the president posted on Truth Social that “The only control or ‘guardrails’ that AI needs is a STRONG AND SMART (High IQ!) PRESIDENT.”
+
+The country cannot wait until his successor arrives in 2029. The incoming Congress should pass an A.I. safety bill and mount a public campaign to pressure Mr. Trump to sign it. At the same time, states should fill the void, passing their own regulations to add pressure for a federal response and to provide a safety net should one not prove forthcoming. In the medium term, federal regulation on the biggest A.I. issues is far preferable to a patchwork of state rules, but states can play a positive role until the federal government acts. A.I. is too important, powerful and dangerous to remain underregulated.
+
+This month, a member of the California legislature, Assemblywoman Rebecca Bauer-Kahan, introduced an A.I. safety bill that is a good start.
+
+Known as the Assure Act, it would impose a mix of oversight and penalties to minimize catastrophic risks, such as cyberattacks and self-replicating A.I. The bill would embed safety auditors inside the companies. Those auditors, assigned by the state and paid by the companies, would conduct prerelease safety tests, produce reports and verify compliance. The bill would also require companies to quickly report worrisome incidents they discovered themselves, and it would provide new protections for whistle-blowers. In extreme cases, the California government could order a company to halt a dangerous experiment, stop the release of a new model or disable an existing model.
+
+There are two main advantages to having the first major state law come from California. The first is speed. Every leading A.I. company has major operations in California and would need to abide by the law. The result would be a de facto national standard for the time being.
+
+The second benefit is state capacity. California has the expertise and resources to make a serious effort. The legislature passed an early A.I. safety law in 2025, and the state has since been working with leading companies, experts and research groups to publish safety reports and create a network of independent auditors.
+
+The California legislature could pass the Assure Act early next year, and it should do so as quickly as it can finalize the key details. Legislators should focus on the clearest and most urgent safety questions, rather than trying to write the final word on A.I. policy. To take one example, the law should avoid empowering regulators to make decisions about A.I. content that people in more moderate and conservative states could see as ideological.
+
+Ideally, Congress would also act soon. Some California legislators are pushing for rules that would go beyond the Assure Act and, among other things, regulate the pace at which A.I. develops. That is a thorny issue with implications for national security because it could affect America’s competition with China for A.I. leadership. Ultimately, it is not states but the federal government, with input from the military and intelligence agencies, that should make decisions about A.I. pacing.
+
+Federal action will be more likely if other states join California and act to highlight the urgency of A.I. safety. Legislators in New York, Virginia and Massachusetts have proposed new safety bills with thoughtful mandates, and they should continue working on them. Litigation can play a valuable role, too. A bipartisan group of states has sued several A.I. companies to halt development of their most dangerous models.
+
+There is historical precedent for state action galvanizing federal action. It happened at the turn of the 20th century, when states like New York and Massachusetts regulated pharmaceuticals before the creation of the Food and Drug Administration. A.I. has the potential to be far more powerful and do far more damage than any prescription drug.
+
+By acting soon, California can provide a necessary check on a profit-driven A.I. industry that is too enamored of its laissez-faire ways. A state law could immediately increase oversight and transparency and reduce the risks from truly dangerous models. What the country learns in California can lay the groundwork for the bipartisan congressional action that America and the world need.
+
+The Times is committed to publishing a diversity of letters to the editor. We’d like to hear what you think about this or any of our articles. Here are some tips. And here’s our email: letters@nytimes.com.
+
+Follow the New York Times Opinion section on Facebook, Instagram, TikTok, Bluesky, WhatsApp and Threads.
