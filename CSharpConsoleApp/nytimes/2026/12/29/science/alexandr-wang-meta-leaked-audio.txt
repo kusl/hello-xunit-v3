@@ -1,0 +1,68 @@
+================================================================================
+alexandr-wang-meta-leaked-audio.html
+Source: PreloadedData  Paragraphs: 25  Words: 1305/1311
+================================================================================
+
+SUMMARY
+
+In recent months, Mark Zuckerberg, the co-founder and chief executive of Meta, has repeatedly argued that the leading artificial intelligence labs should work to empower human workers rather than replace them. But at a private event this past summer, Alexandr Wang, Meta’s chief A.I. officer, discussed the impact of A.I. in very different terms. Speaking to a room filled with start-up founders, Mr. Wang, 29, said that in the coming years, technologies built by Meta and other tech giants would make entrepreneurs like them obsolete.
+
+ARTICLE
+
+At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant
+In unsparing and at times offensive terms, the 29-year-old executive told a gathering of start-up founders that artificial intelligence would replace them all.
+By Cade Metz
+Published 2026-12-29 20:42 UTC
+https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html
+
+In recent months, Mark Zuckerberg, the co-founder and chief executive of Meta, has repeatedly argued that the leading artificial intelligence labs should work to empower human workers rather than replace them.
+
+But at a private event this past summer, Alexandr Wang, Meta’s chief A.I. officer, discussed the impact of A.I. in very different terms. Speaking to a room filled with start-up founders, Mr. Wang, 29, said that in the coming years, technologies built by Meta and other tech giants would make entrepreneurs like them obsolete.
+
+“It will become apparent to everyone in this room at some point that capitalism is a false aim, and that what we need to actually make society go well requires something that looks quite different from starting a company with an idealistic goal,” he said during a retreat this summer for Silicon Valley start-up founders, according to a recording obtained and independently verified by The New York Times.
+
+During a wide-ranging, 45-minute discussion laced with profanity and a slur, Mr. Wang — whom Mr. Zuckerberg handpicked last year to lead the Meta Superintelligence Labs — repeatedly described A.I. as a technology that would replace human workers and potentially damage society.
+
+“We will all recognize that obviously the A.I. is going to be better at making money than us,” he told the gathered entrepreneurs. “We’re such retards. Humans are so stupid. A.I. is definitely going to be better at building businesses than humans.”
+
+Mr. Wang said he joined Meta because the company was among a small number of A.I. labs that would soon control the global economy. He had developed a “sinking feeling,” he said, that these tech giants would become a “siphon” that “slowly hollowed out the entirety of human society and economy, kind of like slurping a bone marrow.”
+
+He felt that he could either “be left as a skeleton, as a dry bone, after that process is complete,” or join one of the leading A.I. companies and “be part of the most important event in the history of humanity.”
+
+As he moved into Meta, Mr. Wang said, he aimed to “completely disempower” the people who oversaw the company’s existing A.I. work, which he called a “shit show,” and replace them with a new team of researchers poached from companies like OpenAI and Google.
+
+In a statement to The Times on Tuesday, Mr. Wang said: “In the spirit of debate, I was specifically asked to explore provocative scenarios about the future of A.I. and challenge the group’s thinking. These excerpts are clearly taken out of context. As Meta’s Chief A.I. Officer, I take seriously the risks associated with A.I. and believe it is important to discuss and debate them, but I firmly believe those risks can be mitigated, which is the work we’re doing every day in our lab. I remain incredibly optimistic about what A.I. can unlock for people around the world, and have spoken extensively about the positive effects on personal empowerment that products like Muse can have.” (Muse is Meta’s A.I. personal assistant.)
+
+At the retreat, Mr. Wang focused many of his remarks on future economic shifts caused by A.I., which, he said, will generate so much wealth that governments will be transformed into welfare states. The people of the world, he added, will need new ways of making themselves relevant in a society dominated by A.I.
+
+Such views are common among executives and researchers inside the leading A.I. labs, including Anthropic, one of Meta’s chief rivals. Last week, Michael Graczyk, a researcher at Anthropic, said on social media that the “elite” thinkers who control society “do not need to be human.”
+
+As many voices argue that a future controlled by A.I. is inevitable, others advocate an approach similar to the one laid out by Mr. Zuckerberg in recent months. The leading companies, they say, can choose to build technologies that complement human workers rather than replacing them. This week, fears over A.I.’s future impact led Congress to summon Mr. Zuckerberg, Dario Amodei of Anthropic and other tech leaders to hearings scheduled for early February.
+
+Mr. Wang, Meta’s first chief A.I. officer, began his appearance at the retreat by describing the qualities he most admired in the founders of Silicon Valley start-ups. Chief among them was “brutal pragmatism.”
+
+This quality was enormously important, he added, in a rapidly changing world. “The world will continue changing ridiculously quickly,” he explained. “It’s quite difficult to imagine being successful if you are unable to fully understand what is happening and then adapt to those things.”
+
+As he continued to describe this particular breed of pragmatism, he pointed to the “effective altruists,” or “E.A.s,” a group of thinkers that has become enormously influential inside the leading A.I. companies. Aiming to maximize social good with mathematical precision, many E.A.s are focused on building A.I. technology that benefits humanity rather than causing harm. But typically, this does not include halting the progress of the technology.
+
+The founders of Anthropic have strong ties to this community, including, most notably, the company’s chief executive. Mr. Amodei recently called on Silicon Valley to “pace” the development of A.I. But he said he was not interested in halting progress, because the technology could “cure most major diseases in the next five to 10 years, greatly accelerate economic growth rates, create a world of abundance and empowerment, and usher in a renaissance of democracy and freedom.”
+
+Mr. Wang seemed to align himself with this view. Asked about his personal thought process, he said he believed in constant reflection, before praising this quality among effective altruists. “E.A.s are generally right about almost everything,” he said.
+
+Before joining Meta, Mr. Wang was himself a start-up founder. After a year at the Massachusetts Institute of Technology, he dropped out of college to found Scale AI, which collected and organized digital data that the leading A.I. companies, including OpenAI, Google and Meta, used to build their technologies. By 2025, though, he decided that Scale, like all other companies, would soon be eclipsed by these tech giants.
+
+Meta had been developing A.I. technologies for years, but in the spring of 2025, its leading model, called LLAMA 4, was significantly less powerful than those developed by Anthropic and OpenAI. To catch up in the A.I. race, Mr. Zuckerberg took drastic action and reorganized his entire A.I. division, spending billions to hire new researchers. He handpicked Mr. Wang to lead the new effort, appointing him as the company’s chief A.I. officer.
+
+At the retreat, Mr. Wang disparaged LLAMA 4, calling it “a bad model” and “a bad hombre.” His new team has since released a batch of A.I. models that are more competitive with those from Anthropic and OpenAI, along with Muse, the personal A.I. agent that has become Meta’s most successful A.I. product.
+
+As Mr. Wang told his audience that companies like Meta would hollow out the economy, nervous laughter rippled across the room. Then, when he took questions from his private audience, one attendee asked how people like them could create a positive future for humanity.
+
+First, Mr. Wang said, they should work to ensure that humanity did not harm itself by creating dangerous A.I. technologies. “There are a lot of ways that humanity could just totally fuck ourselves along the way: bio-risk, societal collapse, macro war with China that just kills a bunch of people,” Mr. Wang added.
+
+If humanity could avoid these disasters, artificial intelligence would create “incredible abundance,” he said, echoing the beliefs of Mr. Amodei, the Anthropic chief executive. Artificial intelligence would replace human workers, he explained, but governments would redistribute the vast amounts of wealth generated by A.I.
+
+“Maybe the world just looks like Norway or something,” he said.
+
+Everyday people would then need new ways of serving humanity. “I could, like, sing songs for my community,” Mr. Wang said. “That would be a way to increase human well-being.”
+
+Eli Tan contributed reporting.
